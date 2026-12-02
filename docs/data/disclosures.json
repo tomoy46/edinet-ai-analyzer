@@ -1,7 +1,227 @@
 {
   "sample": false,
-  "last_success_at": "2026-12-02T12:23:13+09:00",
+  "last_success_at": "2026-12-02T15:02:31+09:00",
   "disclosures": [
+    {
+      "id": "49d0ba4a6219f63ceb8a",
+      "published_at": "2026-12-02T15:00:00+09:00",
+      "security_code": "1820",
+      "company_name": "西松建",
+      "title": "（訂正）「2027年３月期 第２四半期（中間期）決算短信〔日本基準〕(連結)」の一部訂正について",
+      "category": "決算",
+      "importance": 3,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261202590776.pdf"
+    },
+    {
+      "id": "661ff29c00dc1fed2248",
+      "published_at": "2026-12-02T15:00:00+09:00",
+      "security_code": "1941",
+      "company_name": "中電工",
+      "title": "自己株式の公開買付けの結果及び取得終了に関するお知らせ",
+      "category": "TOB",
+      "importance": 5,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261201589531.pdf"
+    },
+    {
+      "id": "59b1c5ddc8897102ec89",
+      "published_at": "2026-12-02T15:00:00+09:00",
+      "security_code": "3372",
+      "company_name": "関門海",
+      "title": "公認会計士等の異動及び一時会計監査人の選任に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261202590786.pdf"
+    },
+    {
+      "id": "bd0593aae6b8b5917dc0",
+      "published_at": "2026-12-02T15:00:00+09:00",
+      "security_code": "4471",
+      "company_name": "三洋化成",
+      "title": "自己株式の取得状況に関するお知らせ",
+      "category": "自社株買い",
+      "importance": 4,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261202590692.pdf"
+    },
+    {
+      "id": "5d027115d2183c69e2d0",
+      "published_at": "2026-12-02T15:00:00+09:00",
+      "security_code": "7524",
+      "company_name": "マルシェ",
+      "title": "公認会計士等の異動及び一時会計監査人の選任に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261202590650.pdf"
+    },
+    {
+      "id": "3a448a3f857d1dc0ef39",
+      "published_at": "2026-12-02T15:00:00+09:00",
+      "security_code": "7562",
+      "company_name": "安楽亭",
+      "title": "不正アクセスによる個人情報漏えいに関するお詫びとお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261202590749.pdf"
+    },
+    {
+      "id": "4bf66d71e31fb5bfde3a",
+      "published_at": "2026-12-02T15:00:00+09:00",
+      "security_code": "7743",
+      "company_name": "シード",
+      "title": "株式併合、単元株式数の定めの廃止及び定款の一部変更に係る承認決議に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261124585348.pdf"
+    },
+    {
+      "id": "95a97640b68f7d66abc8",
+      "published_at": "2026-12-02T15:00:00+09:00",
+      "security_code": "9048",
+      "company_name": "名鉄",
+      "title": "自己株式の取得状況に関するお知らせ",
+      "category": "自社株買い",
+      "importance": 4,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261201590277.pdf"
+    },
+    {
+      "id": "7b412c3ed219597d43c0",
+      "published_at": "2026-12-02T14:30:00+09:00",
+      "security_code": "2810",
+      "company_name": "ハウス食Ｇ",
+      "title": "自己株式の取得状況に関するお知らせ",
+      "category": "自社株買い",
+      "importance": 4,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261202590421.pdf"
+    },
+    {
+      "id": "2b7a049a65790adc91df",
+      "published_at": "2026-12-02T14:30:00+09:00",
+      "security_code": "8600",
+      "company_name": "トモニＨＤ",
+      "title": "自己株式の取得状況に関するお知らせ",
+      "category": "自社株買い",
+      "importance": 4,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261130588499.pdf"
+    },
+    {
+      "id": "e53fbd22217b3b50dc0a",
+      "published_at": "2026-12-02T14:00:00+09:00",
+      "security_code": "1965",
+      "company_name": "テクノ菱和",
+      "title": "自己株式の取得状況に関するお知らせ",
+      "category": "自社株買い",
+      "importance": 4,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261201590265.pdf"
+    },
+    {
+      "id": "c7e5970e45d49d328454",
+      "published_at": "2026-12-02T14:00:00+09:00",
+      "security_code": "3176",
+      "company_name": "三洋貿易",
+      "title": "自己株式の取得状況に関するお知らせ",
+      "category": "自社株買い",
+      "importance": 4,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261201589828.pdf"
+    },
+    {
+      "id": "9336a30896324cd33fb4",
+      "published_at": "2026-12-02T14:00:00+09:00",
+      "security_code": "4189",
+      "company_name": "ＫＨネオケム",
+      "title": "自己株式の取得状況に関するお知らせ",
+      "category": "自社株買い",
+      "importance": 4,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261202590586.pdf"
+    },
+    {
+      "id": "14cea5e32ce21d10129e",
+      "published_at": "2026-12-02T14:00:00+09:00",
+      "security_code": "8511",
+      "company_name": "日証金",
+      "title": "自己株式の取得状況に関するお知らせ",
+      "category": "自社株買い",
+      "importance": 4,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261202590645.pdf"
+    },
+    {
+      "id": "36ea73db560a671f389d",
+      "published_at": "2026-12-02T14:00:00+09:00",
+      "security_code": "8946",
+      "company_name": "エイシアンスター",
+      "title": "暗号資産BNBを活用した株主優待制度の詳細決定に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261202590658.pdf"
+    },
+    {
+      "id": "1455eee16345b7954ccd",
+      "published_at": "2026-12-02T14:00:00+09:00",
+      "security_code": "9531",
+      "company_name": "東瓦斯",
+      "title": "自己株式の取得状況に関するお知らせ",
+      "category": "自社株買い",
+      "importance": 4,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261202590401.pdf"
+    },
+    {
+      "id": "26f7298ff8570553a5d0",
+      "published_at": "2026-12-02T14:00:00+09:00",
+      "security_code": "9823",
+      "company_name": "マミーマートＨＤ",
+      "title": "（訂正・数値データ訂正）「2026年９月期 決算短信〔日本基準〕（連結）」の一部訂正について",
+      "category": "決算",
+      "importance": 3,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261202590592.pdf"
+    },
+    {
+      "id": "9613367d9223ddfccbcb",
+      "published_at": "2026-12-02T13:00:00+09:00",
+      "security_code": "6101",
+      "company_name": "ツガミ",
+      "title": "自己株式の取得状況に関するお知らせ",
+      "category": "自社株買い",
+      "importance": 4,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261201589738.pdf"
+    },
+    {
+      "id": "a048f946b5c8c4e9fba2",
+      "published_at": "2026-12-02T13:00:00+09:00",
+      "security_code": "6177",
+      "company_name": "Ｇ－ＡｐｐＢａｎｋ",
+      "title": "東京証券取引所スタンダード市場への市場区分変更に向けた準備開始のお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261202590450.pdf"
+    },
+    {
+      "id": "8409f4afa746be2ac9c7",
+      "published_at": "2026-12-02T13:00:00+09:00",
+      "security_code": "6440",
+      "company_name": "ＪＵＫＩ",
+      "title": "自己株式の取得状況に関するお知らせ",
+      "category": "自社株買い",
+      "importance": 4,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261202590519.pdf"
+    },
+    {
+      "id": "90c1d5c5f47aa681555c",
+      "published_at": "2026-12-02T12:30:00+09:00",
+      "security_code": "4591",
+      "company_name": "Ｇ－リボミック",
+      "title": "軟骨無形成症治療薬（umedaptanib pegol）の国内第III相臨床試験:患者組み入れ完了のお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261201590303.pdf"
+    },
+    {
+      "id": "2f13a6525a1221310437",
+      "published_at": "2026-12-02T12:25:00+09:00",
+      "security_code": "1557",
+      "company_name": "Ｅ－ＳＳＧＡＴＣ",
+      "title": "State Street SPDR S&P500 ETFに関する日々の開示事項",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261202590575.pdf"
+    },
     {
       "id": "c74a829166b09a200960",
       "published_at": "2026-12-02T12:20:00+09:00",
