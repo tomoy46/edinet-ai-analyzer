@@ -1,7 +1,307 @@
 {
   "sample": false,
-  "last_success_at": "2026-12-02T05:51:23+09:00",
+  "last_success_at": "2026-12-02T12:23:13+09:00",
   "disclosures": [
+    {
+      "id": "c74a829166b09a200960",
+      "published_at": "2026-12-02T12:20:00+09:00",
+      "security_code": "1326",
+      "company_name": "Ｅ－ワールド",
+      "title": "SPDRゴールド・シェアに関する日々の開示事項",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261202590571.pdf"
+    },
+    {
+      "id": "4c84dcd0019421fb6b25",
+      "published_at": "2026-12-02T12:15:00+09:00",
+      "security_code": "1349",
+      "company_name": "Ｅ－ＳＳＧＡ－ＳＩＮ",
+      "title": "アジア国債・公債ＥＴＦ（正式名称：ＡＢＦ汎アジア債券インデックス・ファンド）に関する日々の開示事項",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261202590587.pdf"
+    },
+    {
+      "id": "4ecde0af02bef667019d",
+      "published_at": "2026-12-02T12:00:00+09:00",
+      "security_code": "1326",
+      "company_name": "ＳＰＤＲゴール",
+      "title": "2026年9月期ＳＰＤＲゴールド・シェア決算短信",
+      "category": "決算",
+      "importance": 3,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261202590565.pdf"
+    },
+    {
+      "id": "f82440de073cb4d6c38b",
+      "published_at": "2026-12-02T12:00:00+09:00",
+      "security_code": "3675",
+      "company_name": "クロスマーケティング",
+      "title": "自己株式の取得状況に関するお知らせ",
+      "category": "自社株買い",
+      "importance": 4,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261202590339.pdf"
+    },
+    {
+      "id": "33d3e7ab7f2a225b5ab3",
+      "published_at": "2026-12-02T12:00:00+09:00",
+      "security_code": "3825",
+      "company_name": "ＲＥＭＩＸ",
+      "title": "（開示事項の経過）暗号資産の運用実績、保有状況及び評価損益に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261201590047.pdf"
+    },
+    {
+      "id": "97e4de05fd32a0e23411",
+      "published_at": "2026-12-02T12:00:00+09:00",
+      "security_code": "4116",
+      "company_name": "大日精化",
+      "title": "2027年３月期 第２四半期（中間期）決算説明会資料",
+      "category": "決算",
+      "importance": 3,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261202590405.pdf"
+    },
+    {
+      "id": "7a1f5be09afa5dba45dd",
+      "published_at": "2026-12-02T12:00:00+09:00",
+      "security_code": "8742",
+      "company_name": "小林洋行",
+      "title": "2026年11月の月間売買実績（速報値）に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261202589800.pdf"
+    },
+    {
+      "id": "1a4335835d0ab34d2b5a",
+      "published_at": "2026-12-02T11:30:00+09:00",
+      "security_code": "2070",
+      "company_name": "Ｎ－三菱ＵＦＪ証ＨＤ",
+      "title": "上場ETN（発行者：三菱UFJ証券ホールディングス株式会社）に関する日々の開示事項",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261202590453.pdf"
+    },
+    {
+      "id": "b5174add797c5670221d",
+      "published_at": "2026-12-02T11:30:00+09:00",
+      "security_code": "3672",
+      "company_name": "オルトプラスＨＤ",
+      "title": "（訂正）「2026年９月期決算短信〔日本基準〕（連結）」の一部訂正について",
+      "category": "決算",
+      "importance": 3,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261202590400.pdf"
+    },
+    {
+      "id": "4c6ab66ef4c84a6c7301",
+      "published_at": "2026-12-02T11:30:00+09:00",
+      "security_code": "4397",
+      "company_name": "Ｇ－チームスピリット",
+      "title": "自己株式の取得状況に関するお知らせ",
+      "category": "自社株買い",
+      "importance": 4,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261201590166.pdf"
+    },
+    {
+      "id": "14c6d96f8654aec79520",
+      "published_at": "2026-12-02T11:30:00+09:00",
+      "security_code": "5834",
+      "company_name": "Ｇ－ＳＢＩリーシング",
+      "title": "第３回無担保普通社債の発行に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261202590425.pdf"
+    },
+    {
+      "id": "e26fcbdc34bb018c7711",
+      "published_at": "2026-12-02T11:00:00+09:00",
+      "security_code": "4202",
+      "company_name": "ダイセル",
+      "title": "自己株式の取得状況に関するお知らせ",
+      "category": "自社株買い",
+      "importance": 4,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261202590414.pdf"
+    },
+    {
+      "id": "ae35c2bccd608df15a9a",
+      "published_at": "2026-12-02T11:00:00+09:00",
+      "security_code": "6098",
+      "company_name": "リクルートＨＤ",
+      "title": "自己株式立会外買付取引(ToSTNeT-3)による自己株式の取得結果について",
+      "category": "自社株買い",
+      "importance": 4,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261202590376.pdf"
+    },
+    {
+      "id": "d6e316966b09527df105",
+      "published_at": "2026-12-02T11:00:00+09:00",
+      "security_code": "7516",
+      "company_name": "コーナン商",
+      "title": "自己株式の取得状況に関するお知らせ",
+      "category": "自社株買い",
+      "importance": 4,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261202590325.pdf"
+    },
+    {
+      "id": "d63cd4bf25cdbdc9d84d",
+      "published_at": "2026-12-02T11:00:00+09:00",
+      "security_code": "9220",
+      "company_name": "エフビー介護サービス",
+      "title": "2027年３月期 第２四半期（中間）決算説明資料",
+      "category": "決算",
+      "importance": 3,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261202590383.pdf"
+    },
+    {
+      "id": "837242440b82d7be4f88",
+      "published_at": "2026-12-02T10:30:00+09:00",
+      "security_code": "4063",
+      "company_name": "信越化",
+      "title": "自己株式立会外買付取引（ToSTNeT-3）による自己株式の取得結果に関するお知らせ",
+      "category": "自社株買い",
+      "importance": 4,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261201590291.pdf"
+    },
+    {
+      "id": "f9516a16f680ba575d5a",
+      "published_at": "2026-12-02T10:30:00+09:00",
+      "security_code": "7981",
+      "company_name": "タカラスタン",
+      "title": "自己株式立会外買付取引（ToSTNeT-3）による自己株式の取得結果に関するお知らせ",
+      "category": "自社株買い",
+      "importance": 4,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261202590363.pdf"
+    },
+    {
+      "id": "d561010cecb9022464e5",
+      "published_at": "2026-12-02T10:00:00+09:00",
+      "security_code": "1329",
+      "company_name": "Ｅ－ブラックロック",
+      "title": "上場ETF（管理会社：ブラックロック・ジャパン）に関する日々の開示事項",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261202590374.pdf"
+    },
+    {
+      "id": "4192cf4a5d3e6d03c95c",
+      "published_at": "2026-12-02T10:00:00+09:00",
+      "security_code": "1572",
+      "company_name": "Ｈ株レバレッジダブル",
+      "title": "ＥＴＦの収益分配金見込額のお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261202590332.pdf"
+    },
+    {
+      "id": "586fef10a4ddf35b54f0",
+      "published_at": "2026-12-02T10:00:00+09:00",
+      "security_code": "1573",
+      "company_name": "Ｈ株インバース",
+      "title": "ＥＴＦの収益分配金見込額のお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261202590333.pdf"
+    },
+    {
+      "id": "112847747b88d192421e",
+      "published_at": "2026-12-02T10:00:00+09:00",
+      "security_code": "1671",
+      "company_name": "Ｅ－シンプレクス",
+      "title": "上場ＥＴＦ(管理会社：シンプレクス・アセット・マネジメント)に関する日々の開示事項",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261202590372.pdf"
+    },
+    {
+      "id": "fa5c81c0ae91ba6c48f9",
+      "published_at": "2026-12-02T10:00:00+09:00",
+      "security_code": "1679",
+      "company_name": "ＮＹダウ",
+      "title": "ＥＴＦの収益分配金見込額のお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261202590327.pdf"
+    },
+    {
+      "id": "94adf10b72e97619ea7c",
+      "published_at": "2026-12-02T10:00:00+09:00",
+      "security_code": "5039",
+      "company_name": "Ａ－キットアライブ",
+      "title": "立会外自己株式取得取引による自己株式の取得結果に関するお知らせ",
+      "category": "自社株買い",
+      "importance": 4,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261202590415.pdf"
+    },
+    {
+      "id": "a3a442e8d2329644e786",
+      "published_at": "2026-12-02T10:00:00+09:00",
+      "security_code": "7953",
+      "company_name": "菊水化学工業",
+      "title": "自己株式立会外買付取引（ToSTNeT-3）による自己株式の取得結果及び自己株式の取得終了に関するお知らせ",
+      "category": "自社株買い",
+      "importance": 4,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261202590371.pdf"
+    },
+    {
+      "id": "c6a7a8e2ad831c4f3306",
+      "published_at": "2026-12-02T09:30:00+09:00",
+      "security_code": "6570",
+      "company_name": "共和コーポレーション",
+      "title": "親会社以外の支配株主の異動に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261202589799.pdf"
+    },
+    {
+      "id": "e9e6df294eb94cfa7d09",
+      "published_at": "2026-12-02T09:00:00+09:00",
+      "security_code": "1672",
+      "company_name": "Ｅ－ＷｉｓｄｏｍＴｒ",
+      "title": "上場ETF（管理会社：WisdomTree、外国投資法人：MSL）に関する日々の開示事項",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261202589797.pdf"
+    },
+    {
+      "id": "631a5d55b887b5b10fd0",
+      "published_at": "2026-12-02T09:00:00+09:00",
+      "security_code": "1672",
+      "company_name": "Ｅ－ＷｉｓｄｏｍＴｒ",
+      "title": "上場ETF（管理会社：WisdomTree、外国投資法人：CSL）に関する日々の開示事項",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261202589798.pdf"
+    },
+    {
+      "id": "fa20c00e47273929e6f1",
+      "published_at": "2026-12-02T08:50:00+09:00",
+      "security_code": "1488",
+      "company_name": "ｉＦＪリート",
+      "title": "iFreeETFの収益分配金見込額のお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261201590255.pdf"
+    },
+    {
+      "id": "b5d8c71c83339621de26",
+      "published_at": "2026-12-02T08:30:00+09:00",
+      "security_code": "6072",
+      "company_name": "ＥＲＴＨ Ｇｒｏｕｐ",
+      "title": "バリュー投資事業のKPIに関連する月次開示の開始のお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261202589795.pdf"
+    },
+    {
+      "id": "f2c3fb8e07e8fd691fd1",
+      "published_at": "2026-12-02T08:30:00+09:00",
+      "security_code": "6155",
+      "company_name": "高松機械",
+      "title": "自己株式の取得状況に関するお知らせ",
+      "category": "自社株買い",
+      "importance": 4,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261130588249.pdf"
+    },
     {
       "id": "2996b4e931d7c93ba25f",
       "published_at": "2026-11-30T19:15:00+09:00",
