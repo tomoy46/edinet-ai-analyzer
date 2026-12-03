@@ -1,7 +1,177 @@
 {
   "sample": false,
-  "last_success_at": "2026-12-03T06:33:56+09:00",
+  "last_success_at": "2026-12-03T10:59:33+09:00",
   "disclosures": [
+    {
+      "id": "f8419ebf044bc0938fae",
+      "published_at": "2026-12-03T10:30:00+09:00",
+      "security_code": "1671",
+      "company_name": "Ｅ－シンプレクス",
+      "title": "上場ＥＴＦ(管理会社：シンプレクス・アセット・マネジメント)に関する日々の開示事項",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261203591095.pdf"
+    },
+    {
+      "id": "f5aa87316574f4a52116",
+      "published_at": "2026-12-03T10:30:00+09:00",
+      "security_code": "4249",
+      "company_name": "森六",
+      "title": "自己株式立会外買付取引（ToSTNeT-３）による自己株式の取得結果及び自己株式の取得終了に関するお知らせ",
+      "category": "自社株買い",
+      "importance": 4,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261203591090.pdf"
+    },
+    {
+      "id": "4f1ac83984f7e0c8238a",
+      "published_at": "2026-12-03T10:30:00+09:00",
+      "security_code": "8699",
+      "company_name": "ＨＳＨＤ",
+      "title": "（開示事項の経過）モンゴル銀行法の遵守に関する規制法の改正法案に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261203590994.pdf"
+    },
+    {
+      "id": "714fc70018496e8d5ccc",
+      "published_at": "2026-12-03T10:15:00+09:00",
+      "security_code": "1329",
+      "company_name": "Ｅ－ブラックロック",
+      "title": "上場ETF（管理会社：ブラックロック・ジャパン）に関する日々の開示事項",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261203591071.pdf"
+    },
+    {
+      "id": "b8c8ca7882a7e35b49b5",
+      "published_at": "2026-12-03T10:00:00+09:00",
+      "security_code": "2002",
+      "company_name": "日清粉Ｇ",
+      "title": "自己株式の取得状況に関するお知らせ",
+      "category": "自社株買い",
+      "importance": 4,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261202590634.pdf"
+    },
+    {
+      "id": "1dc0181c19c6eeab72bf",
+      "published_at": "2026-12-03T10:00:00+09:00",
+      "security_code": "3221",
+      "company_name": "ヨシックスＨＤ",
+      "title": "自己株式の市場買付及び取得終了に関するお知らせ （会社法第165条第２項の規定による定款の定めに基づく自己株式の取得）",
+      "category": "自社株買い",
+      "importance": 4,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261202590938.pdf"
+    },
+    {
+      "id": "c74896d4fd12530f6031",
+      "published_at": "2026-12-03T10:00:00+09:00",
+      "security_code": "3941",
+      "company_name": "レンゴー",
+      "title": "自己株式の取得状況に関するお知らせ",
+      "category": "自社株買い",
+      "importance": 4,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261202590454.pdf"
+    },
+    {
+      "id": "9482d013b31ce44cb713",
+      "published_at": "2026-12-03T10:00:00+09:00",
+      "security_code": "4114",
+      "company_name": "日触媒",
+      "title": "自己株式の取得状況に関するお知らせ",
+      "category": "自社株買い",
+      "importance": 4,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261203591042.pdf"
+    },
+    {
+      "id": "2ad940c69047cacec2e6",
+      "published_at": "2026-12-03T09:50:00+09:00",
+      "security_code": "2245",
+      "company_name": "独債７－１０ヘッジ有",
+      "title": "ETFの収益分配金見込額のお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261203591059.pdf"
+    },
+    {
+      "id": "36f165199b424f1c4efa",
+      "published_at": "2026-12-03T09:50:00+09:00",
+      "security_code": "2515",
+      "company_name": "ＮＦ外ＲＥＩＴヘ無",
+      "title": "ETFの収益分配金見込額のお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261203591060.pdf"
+    },
+    {
+      "id": "9e78dcaf78957f1d69b2",
+      "published_at": "2026-12-03T09:50:00+09:00",
+      "security_code": "2554",
+      "company_name": "ＮＦ米社債ヘ有",
+      "title": "ETFの収益分配金見込額のお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261203591061.pdf"
+    },
+    {
+      "id": "5e984e3a25507d7b3a7e",
+      "published_at": "2026-12-03T09:50:00+09:00",
+      "security_code": "2647",
+      "company_name": "米債７－１０ヘッジ無",
+      "title": "ETFの収益分配金見込額のお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261203591062.pdf"
+    },
+    {
+      "id": "34f555441b6a7380fcf8",
+      "published_at": "2026-12-03T09:50:00+09:00",
+      "security_code": "2648",
+      "company_name": "米債７－１０ヘッジ有",
+      "title": "ETFの収益分配金見込額のお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261203591063.pdf"
+    },
+    {
+      "id": "e065126154deed841852",
+      "published_at": "2026-12-03T08:45:00+09:00",
+      "security_code": "7309",
+      "company_name": "シマノ",
+      "title": "代表取締役会長の逝去及び異動に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261202590901.pdf"
+    },
+    {
+      "id": "d25337677fa62d6f7265",
+      "published_at": "2026-12-03T08:30:00+09:00",
+      "security_code": "1672",
+      "company_name": "Ｅ－ＷｉｓｄｏｍＴｒ",
+      "title": "上場ETF（管理会社：WisdomTree、外国投資法人：MSL）に関する日々の開示事項",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261203591001.pdf"
+    },
+    {
+      "id": "22ef5a641d64b61acd5f",
+      "published_at": "2026-12-03T08:30:00+09:00",
+      "security_code": "1672",
+      "company_name": "Ｅ－ＷｉｓｄｏｍＴｒ",
+      "title": "上場ETF（管理会社：WisdomTree、外国投資法人：CSL）に関する日々の開示事項",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261203591003.pdf"
+    },
+    {
+      "id": "41e08006105197c3cbc6",
+      "published_at": "2026-12-03T08:00:00+09:00",
+      "security_code": "6229",
+      "company_name": "オーケーエム",
+      "title": "自己株式の取得状況に関するお知らせ",
+      "category": "自社株買い",
+      "importance": 4,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261202590610.pdf"
+    },
     {
       "id": "49d0ba4a6219f63ceb8a",
       "published_at": "2026-12-02T15:00:00+09:00",
