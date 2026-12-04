@@ -1,7 +1,467 @@
 {
   "sample": false,
-  "last_success_at": "2026-12-04T09:55:24+09:00",
+  "last_success_at": "2026-12-04T13:06:27+09:00",
   "disclosures": [
+    {
+      "id": "0e5c5df694fac6bd3099",
+      "published_at": "2026-12-04T13:00:00+09:00",
+      "security_code": "2804",
+      "company_name": "ブルドックソース",
+      "title": "自己株式取得状況に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261203591537.pdf"
+    },
+    {
+      "id": "f20e2ea91ab4f48f002f",
+      "published_at": "2026-12-04T13:00:00+09:00",
+      "security_code": "3189",
+      "company_name": "ＡＮＡＰ",
+      "title": "公益財団法人財務会計基準機構への加入状況 及び加入に関する考え方等に関するお知らせについて",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261204591983.pdf"
+    },
+    {
+      "id": "a257a0d333c7b733cb60",
+      "published_at": "2026-12-04T13:00:00+09:00",
+      "security_code": "3333",
+      "company_name": "あさひ",
+      "title": "2026年11月度 月次営業速報に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261204591801.pdf"
+    },
+    {
+      "id": "b3eaa10e3c952c5ed042",
+      "published_at": "2026-12-04T12:30:00+09:00",
+      "security_code": "4347",
+      "company_name": "ブロードメディア",
+      "title": "臨時株主総会招集のための基準日設定のお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261130588939.pdf"
+    },
+    {
+      "id": "4ecc615bdf6aa66e9b12",
+      "published_at": "2026-12-04T12:10:00+09:00",
+      "security_code": "1557",
+      "company_name": "Ｅ－ＳＳＧＡＴＣ",
+      "title": "State Street SPDR S&P500 ETFに関する日々の開示事項",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261204591910.pdf"
+    },
+    {
+      "id": "4df12bf0e5451d4c8554",
+      "published_at": "2026-12-04T12:05:00+09:00",
+      "security_code": "1326",
+      "company_name": "Ｅ－ワールド",
+      "title": "SPDRゴールド・シェアに関する日々の開示事項",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261204591889.pdf"
+    },
+    {
+      "id": "876830049dd474e7fdc3",
+      "published_at": "2026-12-04T12:00:00+09:00",
+      "security_code": "1349",
+      "company_name": "Ｅ－ＳＳＧＡ－ＳＩＮ",
+      "title": "アジア国債・公債ＥＴＦ（正式名称：ＡＢＦ汎アジア債券インデックス・ファンド）に関する日々の開示事項",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261204591906.pdf"
+    },
+    {
+      "id": "2880916abbbb3a838d0b",
+      "published_at": "2026-12-04T12:00:00+09:00",
+      "security_code": "2776",
+      "company_name": "新都ＨＤ",
+      "title": "（開示事項の変更）自己株式の取得日及び主要株主の異動日の変更に関するお知らせ",
+      "category": "自社株買い",
+      "importance": 4,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261204591710.pdf"
+    },
+    {
+      "id": "465711c051e980a10655",
+      "published_at": "2026-12-04T12:00:00+09:00",
+      "security_code": "3350",
+      "company_name": "メタプラネット",
+      "title": "ビットコイン保有量の算定基準及びmNAVの算定方法の変更に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261204591909.pdf"
+    },
+    {
+      "id": "01608a9f2b580c2ebfe1",
+      "published_at": "2026-12-04T12:00:00+09:00",
+      "security_code": "3350",
+      "company_name": "メタプラネット",
+      "title": "ビットコイン保有量の算定基準及びmNAVの定義の変更に関する補足説明資料",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261204591917.pdf"
+    },
+    {
+      "id": "c74d0c66360e50700362",
+      "published_at": "2026-12-04T12:00:00+09:00",
+      "security_code": "3350",
+      "company_name": "メタプラネット",
+      "title": "キャピタル・アロケーション・ポリシー（資本配分方針）の一部改定に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261204591920.pdf"
+    },
+    {
+      "id": "72c24f8fdd1c085cf5d5",
+      "published_at": "2026-12-04T12:00:00+09:00",
+      "security_code": "3350",
+      "company_name": "メタプラネット",
+      "title": "ウォレットアドレスの公開終了に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261204591922.pdf"
+    },
+    {
+      "id": "50bccfe8c7c530b635a7",
+      "published_at": "2026-12-04T12:00:00+09:00",
+      "security_code": "5592",
+      "company_name": "Ｇ－くすりの窓口",
+      "title": "期末配当予想の修正（増配）に関するお知らせ",
+      "category": "増配",
+      "importance": 4,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261203591157.pdf"
+    },
+    {
+      "id": "4700ac00d4f6dc4e4df3",
+      "published_at": "2026-12-04T12:00:00+09:00",
+      "security_code": "6614",
+      "company_name": "シキノハイテック",
+      "title": "2027年３月期 上期決算説明資料",
+      "category": "決算",
+      "importance": 3,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261204591778.pdf"
+    },
+    {
+      "id": "e07b290decdfd224ab52",
+      "published_at": "2026-12-04T12:00:00+09:00",
+      "security_code": "8914",
+      "company_name": "エリアリンク",
+      "title": "2026年11月度 月次実績",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261202590446.pdf"
+    },
+    {
+      "id": "4003fcc5962fc3c588b9",
+      "published_at": "2026-12-04T11:40:00+09:00",
+      "security_code": "7162",
+      "company_name": "アストマックス",
+      "title": "自己株式立会外買付取引（ToSTNeT-3）による自己株式取得結果及び自己株式取得終了並びに主要株主及び筆頭株主の異動に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261204591828.pdf"
+    },
+    {
+      "id": "852223c1763c9897c0d8",
+      "published_at": "2026-12-04T11:30:00+09:00",
+      "security_code": "2070",
+      "company_name": "Ｎ－三菱ＵＦＪ証ＨＤ",
+      "title": "上場ETN（発行者：三菱UFJ証券ホールディングス株式会社）に関する日々の開示事項",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261204591758.pdf"
+    },
+    {
+      "id": "4b94ea2da54919e1d1da",
+      "published_at": "2026-12-04T11:30:00+09:00",
+      "security_code": "4680",
+      "company_name": "ラウンドワン",
+      "title": "第47期（2027年３月期）11月の売上の状況に関するお知らせ（速報）",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261203591618.pdf"
+    },
+    {
+      "id": "1cc1f283fbba3a408688",
+      "published_at": "2026-12-04T11:30:00+09:00",
+      "security_code": "8014",
+      "company_name": "蝶理",
+      "title": "昭光通商株式会社の株式の取得（子会社化）に関する株式譲渡契約締結のお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261126586989.pdf"
+    },
+    {
+      "id": "a136eef7979c92e3e8cb",
+      "published_at": "2026-12-04T11:00:00+09:00",
+      "security_code": "6902",
+      "company_name": "デンソー",
+      "title": "自己株式の取得状況に関するお知らせ",
+      "category": "自社株買い",
+      "importance": 4,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261203591431.pdf"
+    },
+    {
+      "id": "c00824851dace698e97f",
+      "published_at": "2026-12-04T11:00:00+09:00",
+      "security_code": "9401",
+      "company_name": "ＴＢＳＨＤ",
+      "title": "自己株式立会外買付取引（ToSTNeT-3）による自己株式の取得結果に関するお知らせ",
+      "category": "自社株買い",
+      "importance": 4,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261204591712.pdf"
+    },
+    {
+      "id": "c24cdddc4e983d49aa27",
+      "published_at": "2026-12-04T10:45:00+09:00",
+      "security_code": "4012",
+      "company_name": "アクシス",
+      "title": "従業員向けインセンティブ・プラン導入のため設定した信託の受託者が行う当社株式の終値取引（ToSTNeT－２）による取得結果に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261118582780.pdf"
+    },
+    {
+      "id": "8028be613b7225f2a67d",
+      "published_at": "2026-12-04T10:40:00+09:00",
+      "security_code": "1557",
+      "company_name": "ＳＰＤＲ５００",
+      "title": "State Street SPDR S&P500 ETF分配金の支払いに係る基準日のお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261204591776.pdf"
+    },
+    {
+      "id": "1f2a91c458227c528ca9",
+      "published_at": "2026-12-04T10:30:00+09:00",
+      "security_code": "1550",
+      "company_name": "ＭＸＳ外株",
+      "title": "ＭＡＸＩＳ ＥＴＦの収益分配金見込額のお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261204591811.pdf"
+    },
+    {
+      "id": "5fc3a283e0deddb05c4f",
+      "published_at": "2026-12-04T10:30:00+09:00",
+      "security_code": "1597",
+      "company_name": "ＭＸＳ Ｊリート",
+      "title": "ＭＡＸＩＳ ＥＴＦの収益分配金見込額のお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261204591812.pdf"
+    },
+    {
+      "id": "3463cfceb69a47d7ad1e",
+      "published_at": "2026-12-04T10:30:00+09:00",
+      "security_code": "2530",
+      "company_name": "ＭＸＳ中国Ａ株１８０",
+      "title": "ＭＡＸＩＳ ＥＴＦの収益分配金見込額のお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261204591813.pdf"
+    },
+    {
+      "id": "a27bb8c4410cbe6397ba",
+      "published_at": "2026-12-04T10:30:00+09:00",
+      "security_code": "2558",
+      "company_name": "ＭＸＳ米株ＳＰ５００",
+      "title": "ＭＡＸＩＳ ＥＴＦの収益分配金見込額のお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261204591814.pdf"
+    },
+    {
+      "id": "ec93f59bc18d9f0061a7",
+      "published_at": "2026-12-04T10:30:00+09:00",
+      "security_code": "2559",
+      "company_name": "ＭＸＳ全世界株式",
+      "title": "ＭＡＸＩＳ ＥＴＦの収益分配金見込額のお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261204591815.pdf"
+    },
+    {
+      "id": "1fc623110bffd9e29caa",
+      "published_at": "2026-12-04T10:30:00+09:00",
+      "security_code": "2630",
+      "company_name": "ＭＸＳ米株ＳＰ５ヘ有",
+      "title": "ＭＡＸＩＳ ＥＴＦの収益分配金見込額のお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261204591816.pdf"
+    },
+    {
+      "id": "774221d47d4cc3b6be48",
+      "published_at": "2026-12-04T10:30:00+09:00",
+      "security_code": "2631",
+      "company_name": "ＭＸＳナス１００",
+      "title": "ＭＡＸＩＳ ＥＴＦの収益分配金見込額のお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261204591817.pdf"
+    },
+    {
+      "id": "9da091cf50b7ec43a7d0",
+      "published_at": "2026-12-04T10:30:00+09:00",
+      "security_code": "2632",
+      "company_name": "ＭＸＳナス１００ヘ有",
+      "title": "ＭＡＸＩＳ ＥＴＦの収益分配金見込額のお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261204591818.pdf"
+    },
+    {
+      "id": "84bf2858110523cb32a4",
+      "published_at": "2026-12-04T10:30:00+09:00",
+      "security_code": "2722",
+      "company_name": "ＩＫホールディングス",
+      "title": "2026年11月度連結月次情報のお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261204591736.pdf"
+    },
+    {
+      "id": "69c21f10051dcc066c85",
+      "published_at": "2026-12-04T10:30:00+09:00",
+      "security_code": "4220",
+      "company_name": "リケンテクノス",
+      "title": "自己株式立会外買付取引（ＴｏＳＴＮｅＴ－３）による自己株式の取得結果に関するお知らせ",
+      "category": "自社株買い",
+      "importance": 4,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261203591201.pdf"
+    },
+    {
+      "id": "047ae1f126f96f587a68",
+      "published_at": "2026-12-04T10:30:00+09:00",
+      "security_code": "4345",
+      "company_name": "シーティーエス",
+      "title": "自己株式の取得状況に関するお知らせ",
+      "category": "自社株買い",
+      "importance": 4,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261204591728.pdf"
+    },
+    {
+      "id": "ee9df47d975ad5896ebe",
+      "published_at": "2026-12-04T10:30:00+09:00",
+      "security_code": "6273",
+      "company_name": "ＳＭＣ",
+      "title": "自己株式の取得状況に関するお知らせ",
+      "category": "自社株買い",
+      "importance": 4,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261204591723.pdf"
+    },
+    {
+      "id": "f4110946bcf79af91594",
+      "published_at": "2026-12-04T10:20:00+09:00",
+      "security_code": "3070",
+      "company_name": "Ｇ－ジェリービーンズ",
+      "title": "資金使途変更に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261204591699.pdf"
+    },
+    {
+      "id": "eee6793514dba2e5bc88",
+      "published_at": "2026-12-04T10:15:00+09:00",
+      "security_code": "1671",
+      "company_name": "Ｅ－シンプレクス",
+      "title": "上場ＥＴＦ(管理会社：シンプレクス・アセット・マネジメント)に関する日々の開示事項",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261204591781.pdf"
+    },
+    {
+      "id": "0123f7bf00337d30ad71",
+      "published_at": "2026-12-04T10:10:00+09:00",
+      "security_code": "1398",
+      "company_name": "ＳＭＤＡＭ Ｊリート",
+      "title": "ＥＴＦの収益分配金見込額のお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261204591751.pdf"
+    },
+    {
+      "id": "4fcc8c201b9eada54071",
+      "published_at": "2026-12-04T10:00:00+09:00",
+      "security_code": "1329",
+      "company_name": "Ｅ－ブラックロック",
+      "title": "上場ETF（管理会社：ブラックロック・ジャパン）に関する日々の開示事項",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261204591713.pdf"
+    },
+    {
+      "id": "c4e63c2605af72a987f1",
+      "published_at": "2026-12-04T10:00:00+09:00",
+      "security_code": "1934",
+      "company_name": "ユアテック",
+      "title": "自己株式の取得状況に関するお知らせ",
+      "category": "自社株買い",
+      "importance": 4,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261203591604.pdf"
+    },
+    {
+      "id": "4e2b1e3dafa83e597a57",
+      "published_at": "2026-12-04T10:00:00+09:00",
+      "security_code": "2926",
+      "company_name": "篠崎屋",
+      "title": "2027年９月期 11月度月次店舗売上のお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261204591656.pdf"
+    },
+    {
+      "id": "36b34addc4149ff8aabf",
+      "published_at": "2026-12-04T10:00:00+09:00",
+      "security_code": "3317",
+      "company_name": "フライングＧ",
+      "title": "2027年３月期11月度 月次業績のお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261201589680.pdf"
+    },
+    {
+      "id": "4b797f173d4b8c9ed992",
+      "published_at": "2026-12-04T10:00:00+09:00",
+      "security_code": "4272",
+      "company_name": "日化薬",
+      "title": "自己株式の取得状況に関するお知らせ",
+      "category": "自社株買い",
+      "importance": 4,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261203591529.pdf"
+    },
+    {
+      "id": "bf91e548e89226db2210",
+      "published_at": "2026-12-04T10:00:00+09:00",
+      "security_code": "6592",
+      "company_name": "マブチモーター",
+      "title": "自己株式立会外買付取引（ToSTNeT-3）による自己株式の取得結果及び自己株式の取得終了に関するお知らせ",
+      "category": "自社株買い",
+      "importance": 4,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261203591565.pdf"
+    },
+    {
+      "id": "a9813b29a1557f68d28c",
+      "published_at": "2026-12-04T10:00:00+09:00",
+      "security_code": "6849",
+      "company_name": "日本光電",
+      "title": "自己株式立会外買付取引（ToSTNeT-3）による自己株式の取得結果および取得終了に関するお知らせ",
+      "category": "自社株買い",
+      "importance": 4,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261204591745.pdf"
+    },
+    {
+      "id": "4c1f5c8acd552a5296d4",
+      "published_at": "2026-12-04T10:00:00+09:00",
+      "security_code": "7840",
+      "company_name": "フラベッドＨ",
+      "title": "自己株式の取得状況に関するお知らせ",
+      "category": "自社株買い",
+      "importance": 4,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261203591368.pdf"
+    },
     {
       "id": "e6f80560312dcdec56c4",
       "published_at": "2026-12-04T09:50:00+09:00",
