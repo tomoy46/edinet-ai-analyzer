@@ -1,7 +1,117 @@
 {
   "sample": false,
-  "last_success_at": "2026-12-03T19:33:37+09:00",
+  "last_success_at": "2026-12-04T09:55:24+09:00",
   "disclosures": [
+    {
+      "id": "e6f80560312dcdec56c4",
+      "published_at": "2026-12-04T09:50:00+09:00",
+      "security_code": "5845",
+      "company_name": "全保連",
+      "title": "通期業績予想の上方修正、並びに期末配当予想の修正（増配）に関するお知らせ",
+      "category": "増配",
+      "importance": 4,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261203591531.pdf"
+    },
+    {
+      "id": "d06c00119be4a9c82b78",
+      "published_at": "2026-12-04T09:45:00+09:00",
+      "security_code": "2859",
+      "company_name": "ＳＴＯＸＸヘッジ有",
+      "title": "ETFの収益分配金見込額のお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261204591717.pdf"
+    },
+    {
+      "id": "b1ca938fbf0cd7a2b52f",
+      "published_at": "2026-12-04T09:00:00+09:00",
+      "security_code": "5121",
+      "company_name": "藤コンポ",
+      "title": "2027年３月期第２四半期（中間期）決算説明資料",
+      "category": "決算",
+      "importance": 3,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261204591668.pdf"
+    },
+    {
+      "id": "c5e9e9225201db2f64f9",
+      "published_at": "2026-12-04T08:59:00+09:00",
+      "security_code": "1719",
+      "company_name": "安藤ハザマ",
+      "title": "（開示事項の経過）施工中の工事に係る補修・補強計画の確定および追加費用等の発生に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261203591538.pdf"
+    },
+    {
+      "id": "9888736cc1a6962cc6d8",
+      "published_at": "2026-12-04T08:59:00+09:00",
+      "security_code": "1719",
+      "company_name": "安藤ハザマ",
+      "title": "特別利益（投資有価証券売却益）の計上見込みに関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261203591526.pdf"
+    },
+    {
+      "id": "da6e1a4496966f89289e",
+      "published_at": "2026-12-04T08:59:00+09:00",
+      "security_code": "1719",
+      "company_name": "安藤ハザマ",
+      "title": "2027年３月期 通期業績予想の修正に関するお知らせ",
+      "category": "業績予想修正",
+      "importance": 4,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261203591500.pdf"
+    },
+    {
+      "id": "5f66675cd63399836b4b",
+      "published_at": "2026-12-04T08:55:00+09:00",
+      "security_code": "2552",
+      "company_name": "上場Ｊリート偶数月",
+      "title": "ＥＴＦの収益分配金見込額のお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261204591665.pdf"
+    },
+    {
+      "id": "3891a8f3dbfd758a8121",
+      "published_at": "2026-12-04T08:50:00+09:00",
+      "security_code": "6306",
+      "company_name": "日工",
+      "title": "2027年3月期 第2四半期 決算説明会資料",
+      "category": "決算",
+      "importance": 3,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261203591516.pdf"
+    },
+    {
+      "id": "7125c2ed28bcd813fe5b",
+      "published_at": "2026-12-04T08:30:00+09:00",
+      "security_code": "1672",
+      "company_name": "Ｅ－ＷｉｓｄｏｍＴｒ",
+      "title": "上場ETF（管理会社：WisdomTree、外国投資法人：MSL）に関する日々の開示事項",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261204591681.pdf"
+    },
+    {
+      "id": "0c8218455fe38e7aadd8",
+      "published_at": "2026-12-04T08:30:00+09:00",
+      "security_code": "1672",
+      "company_name": "Ｅ－ＷｉｓｄｏｍＴｒ",
+      "title": "上場ETF（管理会社：WisdomTree、外国投資法人：CSL）に関する日々の開示事項",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261204591682.pdf"
+    },
+    {
+      "id": "569f4c19bb6632fe7c3b",
+      "published_at": "2026-12-04T08:30:00+09:00",
+      "security_code": "2183",
+      "company_name": "リニカル",
+      "title": "2027年3月期 第2四半期決算 決算説明会資料",
+      "category": "決算",
+      "importance": 3,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261203591515.pdf"
+    },
     {
       "id": "631e2faaaea8809cb7ba",
       "published_at": "2026-12-03T18:15:00+09:00",
