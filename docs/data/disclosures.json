@@ -1,7 +1,207 @@
 {
   "sample": false,
-  "last_success_at": "2026-12-07T16:49:22+09:00",
+  "last_success_at": "2026-12-07T22:04:57+09:00",
   "disclosures": [
+    {
+      "id": "02b973b50c9ab0ac23c5",
+      "published_at": "2026-12-07T19:30:00+09:00",
+      "security_code": "2612",
+      "company_name": "かどや製油",
+      "title": "（変更）「株式会社ITG-Gホールディングスによる当社株式に対する 公開買付けに関する賛同の意見表明及び応募推奨のお知らせ」の一部変更に関するお知らせ",
+      "category": "TOB",
+      "importance": 5,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261207592832.pdf"
+    },
+    {
+      "id": "9e3d316b1dc786b83873",
+      "published_at": "2026-12-07T19:30:00+09:00",
+      "security_code": "3839",
+      "company_name": "ＯＤＫ",
+      "title": "当社が提供するシステムへの不正アクセス及びお客様情報の漏えいの可能性に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261207592730.pdf"
+    },
+    {
+      "id": "503c87e099b64d5c35a5",
+      "published_at": "2026-12-07T18:00:00+09:00",
+      "security_code": "1950",
+      "company_name": "日本電設",
+      "title": "株式分割、株式分割に伴う定款の一部変更、 配当予想の修正及び株主優待制度の新設に関するお知らせ",
+      "category": "優待新設",
+      "importance": 5,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261201590019.pdf"
+    },
+    {
+      "id": "c1fc8d6d1c19238c85c3",
+      "published_at": "2026-12-07T18:00:00+09:00",
+      "security_code": "1950",
+      "company_name": "日本電設",
+      "title": "完全子会社の吸収合併（簡易合併・略式合併）に関するお知らせ",
+      "category": "M&A",
+      "importance": 5,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261201590001.pdf"
+    },
+    {
+      "id": "5fcce669fbfc4b4907e9",
+      "published_at": "2026-12-07T17:45:00+09:00",
+      "security_code": "3848",
+      "company_name": "データアプリ",
+      "title": "投資有価証券売却益（特別利益）の計上に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261204592148.pdf"
+    },
+    {
+      "id": "4ac73a0d63b9a51f9c6d",
+      "published_at": "2026-12-07T17:45:00+09:00",
+      "security_code": "3848",
+      "company_name": "データアプリ",
+      "title": "業績予想の修正に関するお知らせ",
+      "category": "業績予想修正",
+      "importance": 4,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261204592077.pdf"
+    },
+    {
+      "id": "d91e22646f625c9d46e4",
+      "published_at": "2026-12-07T17:45:00+09:00",
+      "security_code": "7504",
+      "company_name": "高速",
+      "title": "（開示事項の経過）投資有価証券売却益（特別利益）の計上に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261206592306.pdf"
+    },
+    {
+      "id": "247fdd1ec8557aba066a",
+      "published_at": "2026-12-07T17:40:00+09:00",
+      "security_code": "2245",
+      "company_name": "独債７－１０ヘッジ有",
+      "title": "ETFの収益分配のお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261207592812.pdf"
+    },
+    {
+      "id": "8fe279f2c675e1460492",
+      "published_at": "2026-12-07T17:40:00+09:00",
+      "security_code": "2515",
+      "company_name": "ＮＦ外ＲＥＩＴヘ無",
+      "title": "ETFの収益分配のお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261207592813.pdf"
+    },
+    {
+      "id": "a4ebc010157a39d550aa",
+      "published_at": "2026-12-07T17:40:00+09:00",
+      "security_code": "2554",
+      "company_name": "ＮＦ米社債ヘ有",
+      "title": "ETFの収益分配のお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261207592814.pdf"
+    },
+    {
+      "id": "930145136fa1bfa9d74e",
+      "published_at": "2026-12-07T17:40:00+09:00",
+      "security_code": "2647",
+      "company_name": "米債７－１０ヘッジ無",
+      "title": "ETFの収益分配のお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261207592815.pdf"
+    },
+    {
+      "id": "69f4c3ea217cbc1b2c96",
+      "published_at": "2026-12-07T17:40:00+09:00",
+      "security_code": "2648",
+      "company_name": "米債７－１０ヘッジ有",
+      "title": "ETFの収益分配のお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261207592816.pdf"
+    },
+    {
+      "id": "f0ab88e8f1b6a597e85e",
+      "published_at": "2026-12-07T17:00:00+09:00",
+      "security_code": "2982",
+      "company_name": "ＡＤワークスグループ",
+      "title": "2026年12月期第３四半期 決算説明会動画公開のお知らせ",
+      "category": "決算",
+      "importance": 3,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261204592269.pdf"
+    },
+    {
+      "id": "ea9933e3041ecc8fef66",
+      "published_at": "2026-12-07T17:00:00+09:00",
+      "security_code": "2982",
+      "company_name": "ＡＤワークスグループ",
+      "title": "「2026年12月期 第３四半期 決算説明会（機関投資家・アナリスト向け）」書き起こし",
+      "category": "決算",
+      "importance": 3,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261204592268.pdf"
+    },
+    {
+      "id": "9399d2efb34b3579a95e",
+      "published_at": "2026-12-07T17:00:00+09:00",
+      "security_code": "3001",
+      "company_name": "片倉",
+      "title": "自己株式の取得及び自己株式立会外買付取引（ToSTNeT-3）による自己株式の買付けに関するお知らせ",
+      "category": "自社株買い",
+      "importance": 4,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261207592738.pdf"
+    },
+    {
+      "id": "bb10ece799e4c84dd52c",
+      "published_at": "2026-12-07T17:00:00+09:00",
+      "security_code": "3279",
+      "company_name": "Ｒ－ＡＰＩ",
+      "title": "資金の借入れに関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261207592423.pdf"
+    },
+    {
+      "id": "3dd8b9fc1f974f324b3e",
+      "published_at": "2026-12-07T17:00:00+09:00",
+      "security_code": "8897",
+      "company_name": "ミラースＨＤ",
+      "title": "カシューナッツ事業からの撤退方針の決定に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261207592382.pdf"
+    },
+    {
+      "id": "21740a6ba38b7c1a0e30",
+      "published_at": "2026-12-07T17:00:00+09:00",
+      "security_code": "9889",
+      "company_name": "ＪＢＣＣ ＨＤ",
+      "title": "売出価格等の決定に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261207592388.pdf"
+    },
+    {
+      "id": "bfbb328ef4b5e1ce50f7",
+      "published_at": "2026-12-07T17:00:00+09:00",
+      "security_code": "9889",
+      "company_name": "ＪＢＣＣ ＨＤ",
+      "title": "（開示事項の経過）自己株式取得に係る事項の決定に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261207592395.pdf"
+    },
+    {
+      "id": "95f5cf272b880d50f1bd",
+      "published_at": "2026-12-07T16:50:00+09:00",
+      "security_code": "1305",
+      "company_name": "Ｅ－ダイワＥＴＦ",
+      "title": "上場ETF（管理会社：大和アセットマネジメント）に関する日々の開示事項",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261207592752.pdf"
+    },
     {
       "id": "b8de2c97021e42eaa59a",
       "published_at": "2026-12-07T16:45:00+09:00",
