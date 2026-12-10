@@ -1,7 +1,27 @@
 {
   "sample": false,
-  "last_success_at": "2026-12-11T02:57:27+09:00",
+  "last_success_at": "2026-12-11T08:24:01+09:00",
   "disclosures": [
+    {
+      "id": "f971dad30ec8b3bb3ed3",
+      "published_at": "2026-12-11T07:30:00+09:00",
+      "security_code": "4502",
+      "company_name": "武田薬",
+      "title": "2032年までに重点疾患領域でリーダーシップを確立し業界トップクラスの成長を実現へ（１／２）",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261210594865.pdf"
+    },
+    {
+      "id": "3eca19fa2f8ff760f945",
+      "published_at": "2026-12-11T07:30:00+09:00",
+      "security_code": "4502",
+      "company_name": "武田薬",
+      "title": "2032年までに重点疾患領域でリーダーシップを確立し業界トップクラスの成長を実現へ（２／２）",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261210594870.pdf"
+    },
     {
       "id": "258c9f57fa21531c823a",
       "published_at": "2026-12-10T22:00:00+09:00",
