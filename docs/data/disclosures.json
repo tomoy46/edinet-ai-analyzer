@@ -1,7 +1,137 @@
 {
   "sample": false,
-  "last_success_at": "2026-12-11T08:24:01+09:00",
+  "last_success_at": "2026-12-11T10:52:43+09:00",
   "disclosures": [
+    {
+      "id": "bc7bff8e87ebafab7125",
+      "published_at": "2026-12-11T10:10:00+09:00",
+      "security_code": "6613",
+      "company_name": "Ｇ－ＱＤレーザ",
+      "title": "台湾における一部報道について",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261210594768.pdf"
+    },
+    {
+      "id": "9af47cbc826bdc1395d4",
+      "published_at": "2026-12-11T10:00:00+09:00",
+      "security_code": "1329",
+      "company_name": "Ｅ－ブラックロック",
+      "title": "上場ETF（管理会社：ブラックロック・ジャパン）に関する日々の開示事項",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261211594934.pdf"
+    },
+    {
+      "id": "399c01f01389cb1d986a",
+      "published_at": "2026-12-11T10:00:00+09:00",
+      "security_code": "1671",
+      "company_name": "Ｅ－シンプレクス",
+      "title": "上場ＥＴＦ(管理会社：シンプレクス・アセット・マネジメント)に関する日々の開示事項",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261211594951.pdf"
+    },
+    {
+      "id": "0b2e114f4059e8c24a04",
+      "published_at": "2026-12-11T10:00:00+09:00",
+      "security_code": "3600",
+      "company_name": "フジックス",
+      "title": "営業外利益（受取配当金）の受領に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261211594930.pdf"
+    },
+    {
+      "id": "dc4df998f343f649147d",
+      "published_at": "2026-12-11T10:00:00+09:00",
+      "security_code": "4264",
+      "company_name": "Ｇ－セキュア",
+      "title": "自己株式立会外買付取引（ToSTNeT-3）による自己株式の取得結果及び取得終了に関するお知らせ",
+      "category": "自社株買い",
+      "importance": 4,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261210594848.pdf"
+    },
+    {
+      "id": "67551ab4d0ae1b579915",
+      "published_at": "2026-12-11T10:00:00+09:00",
+      "security_code": "9008",
+      "company_name": "京王",
+      "title": "2027年３月期半期報告書の提出完了に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261210594721.pdf"
+    },
+    {
+      "id": "6ee5330feb0e7cead049",
+      "published_at": "2026-12-11T09:30:00+09:00",
+      "security_code": "1672",
+      "company_name": "Ｅ－ＷｉｓｄｏｍＴｒ",
+      "title": "上場ETF（管理会社：WisdomTree、外国投資法人：MSL）に関する日々の開示事項",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261211594931.pdf"
+    },
+    {
+      "id": "216c3f13d26f355476d1",
+      "published_at": "2026-12-11T09:30:00+09:00",
+      "security_code": "1672",
+      "company_name": "Ｅ－ＷｉｓｄｏｍＴｒ",
+      "title": "上場ETF（管理会社：WisdomTree、外国投資法人：CSL）に関する日々の開示事項",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261211594932.pdf"
+    },
+    {
+      "id": "f27c8d34a96f5ebfc08d",
+      "published_at": "2026-12-11T09:30:00+09:00",
+      "security_code": "3358",
+      "company_name": "Ｔｒａｉｌｈｅａｄ",
+      "title": "第三者割当による新株式及び第6回新株予約権の発行並びに主要株主の異動に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261210594512.pdf"
+    },
+    {
+      "id": "f319422312bdc8f4a1ba",
+      "published_at": "2026-12-11T09:30:00+09:00",
+      "security_code": "3358",
+      "company_name": "Ｔｒａｉｌｈｅａｄ",
+      "title": "ULTIMATE CLASSIC INVESTMENT LLCとの資本業務提携に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261211594914.pdf"
+    },
+    {
+      "id": "8ed7084f122d237b5df5",
+      "published_at": "2026-12-11T09:30:00+09:00",
+      "security_code": "3358",
+      "company_name": "Ｔｒａｉｌｈｅａｄ",
+      "title": "第三者割当増資 ・ 資本業務提携 ・ 日本食文化承継事業 補足説明資料",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261211594915.pdf"
+    },
+    {
+      "id": "dc233a30c4ea0dc9b5dc",
+      "published_at": "2026-12-11T09:10:00+09:00",
+      "security_code": "3750",
+      "company_name": "ＡＤＲバイオメディカ",
+      "title": "「NeoCella」関連製品の追加受注に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261211594913.pdf"
+    },
+    {
+      "id": "ed3b0660cacc3fc9cfe0",
+      "published_at": "2026-12-11T09:00:00+09:00",
+      "security_code": "2768",
+      "company_name": "双日",
+      "title": "特定子会社の異動に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261210594355.pdf"
+    },
     {
       "id": "f971dad30ec8b3bb3ed3",
       "published_at": "2026-12-11T07:30:00+09:00",
