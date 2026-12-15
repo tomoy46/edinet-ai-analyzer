@@ -1,7 +1,177 @@
 {
   "sample": false,
-  "last_success_at": "2026-12-15T11:31:17+09:00",
+  "last_success_at": "2026-12-15T14:32:30+09:00",
   "disclosures": [
+    {
+      "id": "d786d815855e87d9cda9",
+      "published_at": "2026-12-15T14:30:00+09:00",
+      "security_code": "4462",
+      "company_name": "石原ケミカル",
+      "title": "自己株式取得に係る事項の一部変更に関するお知らせ （会社法第165 条第2 項の規定による定款の定めに基づく自己株式の取得）",
+      "category": "自社株買い",
+      "importance": 4,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261215596532.pdf"
+    },
+    {
+      "id": "3913a11f343e08d1c4c8",
+      "published_at": "2026-12-15T14:00:00+09:00",
+      "security_code": "4347",
+      "company_name": "ブロードメディア",
+      "title": "株式会社NSSK-EPSILON1による当社株券に対する公開買付けの結果並びに親会社、主要株主及び主要株主である筆頭株主の異動に関するお知らせ",
+      "category": "TOB",
+      "importance": 5,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261211595442.pdf"
+    },
+    {
+      "id": "0d56bb424f9329eba910",
+      "published_at": "2026-12-15T14:00:00+09:00",
+      "security_code": "7771",
+      "company_name": "日本精密",
+      "title": "当社に対する訴訟の提起に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261102562869.pdf"
+    },
+    {
+      "id": "1da48c1b032b9abd80f8",
+      "published_at": "2026-12-15T13:00:00+09:00",
+      "security_code": "1376",
+      "company_name": "カネコ種苗",
+      "title": "自己株式の処分の払込完了及び一部失権に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261210594289.pdf"
+    },
+    {
+      "id": "eaf8219df33784cf300e",
+      "published_at": "2026-12-15T13:00:00+09:00",
+      "security_code": "1766",
+      "company_name": "東建コーポ",
+      "title": "2027年４月期半期報告書の提出期限延長に関する承認申請書提出のお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261215596807.pdf"
+    },
+    {
+      "id": "36d0853c1d9acdb20302",
+      "published_at": "2026-12-15T13:00:00+09:00",
+      "security_code": "2117",
+      "company_name": "ウェルネオシュガー",
+      "title": "自己株式の処分の払込完了および一部失権に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261214596166.pdf"
+    },
+    {
+      "id": "724cdeb8d262c6634e42",
+      "published_at": "2026-12-15T13:00:00+09:00",
+      "security_code": "3474",
+      "company_name": "Ｇ－Ｇ－ＦＡＣ",
+      "title": "自己株式の消却に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261215596880.pdf"
+    },
+    {
+      "id": "0baa10cb872f444137cb",
+      "published_at": "2026-12-15T13:00:00+09:00",
+      "security_code": "6232",
+      "company_name": "Ｇ－ＡＣＳＬ",
+      "title": "営業外収益の計上見込みに関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261215596977.pdf"
+    },
+    {
+      "id": "0a5dc48c8e481b399080",
+      "published_at": "2026-12-15T13:00:00+09:00",
+      "security_code": "7604",
+      "company_name": "梅の花グループ",
+      "title": "2027年４月期第２四半期（中間期）連結業績予想と実績値との差異及び通期連結業績予想の修正（上方修正）に関するお知らせ",
+      "category": "業績予想修正",
+      "importance": 4,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261215596864.pdf"
+    },
+    {
+      "id": "8eeadca68a00358c26ef",
+      "published_at": "2026-12-15T13:00:00+09:00",
+      "security_code": "7604",
+      "company_name": "梅の花グループ",
+      "title": "2027年４月期 第２四半期（中間期）決算短信〔日本基準〕（連結）",
+      "category": "決算",
+      "importance": 3,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261215596853.pdf"
+    },
+    {
+      "id": "95d5fa6454737287f0bb",
+      "published_at": "2026-12-15T13:00:00+09:00",
+      "security_code": "7604",
+      "company_name": "梅の花グループ",
+      "title": "法人税等調整額（益）の計上に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261215596910.pdf"
+    },
+    {
+      "id": "44e443f20eff8b68a6f0",
+      "published_at": "2026-12-15T12:30:00+09:00",
+      "security_code": "6269",
+      "company_name": "三井海洋",
+      "title": "自己株式の取得結果および取得終了並びに自己株式の消却株式数",
+      "category": "自社株買い",
+      "importance": 4,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261215596637.pdf"
+    },
+    {
+      "id": "21448736a30e99f53919",
+      "published_at": "2026-12-15T12:20:00+09:00",
+      "security_code": "1557",
+      "company_name": "Ｅ－ＳＳＧＡＴＣ",
+      "title": "State Street SPDR S&P500 ETFに関する日々の開示事項",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261215596852.pdf"
+    },
+    {
+      "id": "1e5080af7296d9a7dfc5",
+      "published_at": "2026-12-15T12:15:00+09:00",
+      "security_code": "1326",
+      "company_name": "Ｅ－ワールド",
+      "title": "SPDRゴールド・シェアに関する日々の開示事項",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261215596862.pdf"
+    },
+    {
+      "id": "fcf30ad6e209141e37ff",
+      "published_at": "2026-12-15T12:10:00+09:00",
+      "security_code": "1349",
+      "company_name": "Ｅ－ＳＳＧＡ－ＳＩＮ",
+      "title": "アジア国債・公債ＥＴＦ（正式名称：ＡＢＦ汎アジア債券インデックス・ファンド）に関する日々の開示事項",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261215596839.pdf"
+    },
+    {
+      "id": "7fead9770fca72e67e60",
+      "published_at": "2026-12-15T12:00:00+09:00",
+      "security_code": "3004",
+      "company_name": "神栄",
+      "title": "カナダにおける民事訴訟の和解および和解に伴う特別損失の計上に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261215596546.pdf"
+    },
+    {
+      "id": "1b1894d60c1c44a1d6d9",
+      "published_at": "2026-12-15T12:00:00+09:00",
+      "security_code": "4579",
+      "company_name": "Ｇ－ラクオリア創薬",
+      "title": "胃酸分泌抑制剤tegoprazanの日本における共同開発・ライセンス契約締結に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261215596496.pdf"
+    },
     {
       "id": "f96f3c5deb8883549545",
       "published_at": "2026-12-15T11:30:00+09:00",
