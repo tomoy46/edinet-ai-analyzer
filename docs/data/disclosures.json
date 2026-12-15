@@ -1,7 +1,207 @@
 {
   "sample": false,
-  "last_success_at": "2026-12-15T03:57:48+09:00",
+  "last_success_at": "2026-12-15T11:31:17+09:00",
   "disclosures": [
+    {
+      "id": "f96f3c5deb8883549545",
+      "published_at": "2026-12-15T11:30:00+09:00",
+      "security_code": "2070",
+      "company_name": "Ｎ－三菱ＵＦＪ証ＨＤ",
+      "title": "上場ETN（発行者：三菱UFJ証券ホールディングス株式会社）に関する日々の開示事項",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261215596735.pdf"
+    },
+    {
+      "id": "03666df10384015a0fc4",
+      "published_at": "2026-12-15T11:30:00+09:00",
+      "security_code": "4058",
+      "company_name": "Ｇ－トヨクモ",
+      "title": "ヴェルク株式会社の株式の取得（子会社化）に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261214595976.pdf"
+    },
+    {
+      "id": "2d26fd2fb091b66a25c0",
+      "published_at": "2026-12-15T11:30:00+09:00",
+      "security_code": "4058",
+      "company_name": "Ｇ－トヨクモ",
+      "title": "人事異動に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261214595977.pdf"
+    },
+    {
+      "id": "b5e8939ab866c422f90e",
+      "published_at": "2026-12-15T11:30:00+09:00",
+      "security_code": "4058",
+      "company_name": "Ｇ－トヨクモ",
+      "title": "2026年11月度 月次売上速報に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261214595978.pdf"
+    },
+    {
+      "id": "138d4a6d2c3cd08081f2",
+      "published_at": "2026-12-15T11:00:00+09:00",
+      "security_code": "2440",
+      "company_name": "ぐるなび",
+      "title": "2027年3月期第2四半期（中間期）決算に関する主な質疑応答（要旨）",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261214595743.pdf"
+    },
+    {
+      "id": "3199e3a2920a1faed5d3",
+      "published_at": "2026-12-15T11:00:00+09:00",
+      "security_code": "4076",
+      "company_name": "Ｇ－シイエヌエス",
+      "title": "（開示事項の経過）ロータスビジネスコンサルティング株式会社の株式の取得（子会社化）完了のお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261209594000.pdf"
+    },
+    {
+      "id": "ef08591a11af978bd6be",
+      "published_at": "2026-12-15T11:00:00+09:00",
+      "security_code": "5992",
+      "company_name": "中央発条",
+      "title": "投資有価証券売却のお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261214596346.pdf"
+    },
+    {
+      "id": "514846af744087ed7639",
+      "published_at": "2026-12-15T11:00:00+09:00",
+      "security_code": "6440",
+      "company_name": "ＪＵＫＩ",
+      "title": "自己株式の取得状況及び取得終了に関するお知らせ",
+      "category": "自社株買い",
+      "importance": 4,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261215596618.pdf"
+    },
+    {
+      "id": "986895577af69b7d03a7",
+      "published_at": "2026-12-15T10:30:00+09:00",
+      "security_code": "2371",
+      "company_name": "カカクコム",
+      "title": "（変更）「Kamgras １株式会社による当社株券等に対する公開買付けに関する賛同の意見表明及び応募推奨のお知らせ」の一部変更に関するお知らせ",
+      "category": "TOB",
+      "importance": 5,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261215596689.pdf"
+    },
+    {
+      "id": "a4815f7185f2615f77e9",
+      "published_at": "2026-12-15T10:30:00+09:00",
+      "security_code": "3807",
+      "company_name": "Ｇ－フィスコ",
+      "title": "（開示事項の経過）当社の主要株主である筆頭株主の異動に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261215596708.pdf"
+    },
+    {
+      "id": "764f289dec561be0cf87",
+      "published_at": "2026-12-15T10:30:00+09:00",
+      "security_code": "3825",
+      "company_name": "ＲＥＭＩＸ",
+      "title": "（開示事項の経過）暗号資産（ビットコイン）の追加購入に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261215596662.pdf"
+    },
+    {
+      "id": "1e7d930dbfb5ddbea09b",
+      "published_at": "2026-12-15T10:30:00+09:00",
+      "security_code": "5955",
+      "company_name": "ワイズＨＤ",
+      "title": "自己株式の取得状況及び取得終了に関するお知らせ",
+      "category": "自社株買い",
+      "importance": 4,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261215596544.pdf"
+    },
+    {
+      "id": "96b63b3fb3fd11085482",
+      "published_at": "2026-12-15T10:30:00+09:00",
+      "security_code": "7409",
+      "company_name": "Ｇ－ＡｅｒｏＥｄｇｅ",
+      "title": "主要株主である筆頭株主の当社株式保有方針に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261215596579.pdf"
+    },
+    {
+      "id": "becc23b5839e3ac38e9d",
+      "published_at": "2026-12-15T10:00:00+09:00",
+      "security_code": "1329",
+      "company_name": "Ｅ－ブラックロック",
+      "title": "上場ETF（管理会社：ブラックロック・ジャパン）に関する日々の開示事項",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261215596607.pdf"
+    },
+    {
+      "id": "8aa8448d3908e324beb0",
+      "published_at": "2026-12-15T10:00:00+09:00",
+      "security_code": "1671",
+      "company_name": "Ｅ－シンプレクス",
+      "title": "上場ＥＴＦ(管理会社：シンプレクス・アセット・マネジメント)に関する日々の開示事項",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261215596599.pdf"
+    },
+    {
+      "id": "fc660f38e450b782fd9d",
+      "published_at": "2026-12-15T10:00:00+09:00",
+      "security_code": "7059",
+      "company_name": "コプロＨＤ",
+      "title": "2026年11月度 在籍技術者数、稼働技術者数・稼働率の月次開示に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261214596455.pdf"
+    },
+    {
+      "id": "9468fbb7e4b441206572",
+      "published_at": "2026-12-15T09:30:00+09:00",
+      "security_code": "6145",
+      "company_name": "ＮＩＴＴＯＫＵ",
+      "title": "大型受注に関するお知らせ（開示事項の経過）",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261211595498.pdf"
+    },
+    {
+      "id": "e7d25f84b6400ee55c63",
+      "published_at": "2026-12-15T09:00:00+09:00",
+      "security_code": "1672",
+      "company_name": "Ｅ－ＷｉｓｄｏｍＴｒ",
+      "title": "上場ETF（管理会社：WisdomTree、外国投資法人：MSL）に関する日々の開示事項",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261215596530.pdf"
+    },
+    {
+      "id": "a95810fbb2df112c5864",
+      "published_at": "2026-12-15T09:00:00+09:00",
+      "security_code": "1672",
+      "company_name": "Ｅ－ＷｉｓｄｏｍＴｒ",
+      "title": "上場ETF（管理会社：WisdomTree、外国投資法人：CSL）に関する日々の開示事項",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261215596531.pdf"
+    },
+    {
+      "id": "cb7f5129d8fbe4f3c219",
+      "published_at": "2026-12-15T08:30:00+09:00",
+      "security_code": "4397",
+      "company_name": "Ｇ－チームスピリット",
+      "title": "当社取締役に対する譲渡制限付株式報酬としての自己株式の処分に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261214595757.pdf"
+    },
     {
       "id": "7b60ce50fb86b14fa04d",
       "published_at": "2026-12-14T20:10:00+09:00",
