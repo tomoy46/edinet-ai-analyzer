@@ -1,7 +1,117 @@
 {
   "sample": false,
-  "last_success_at": "2026-12-16T07:54:32+09:00",
+  "last_success_at": "2026-12-16T11:34:43+09:00",
   "disclosures": [
+    {
+      "id": "f3702817da2b794eac41",
+      "published_at": "2026-12-16T11:30:00+09:00",
+      "security_code": "2070",
+      "company_name": "Ｎ－三菱ＵＦＪ証ＨＤ",
+      "title": "上場ETN（発行者：三菱UFJ証券ホールディングス株式会社）に関する日々の開示事項",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261216597472.pdf"
+    },
+    {
+      "id": "dfcb89cb7c87b998acb8",
+      "published_at": "2026-12-16T11:30:00+09:00",
+      "security_code": "4596",
+      "company_name": "Ｇ－窪田製薬ＨＤ",
+      "title": "（開示事項の経過）エミクススタト塩酸塩「Retakubo」の最終製剤（経口錠剤）製造開始に伴う 第２マイルストーン対価受領のお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261216597492.pdf"
+    },
+    {
+      "id": "e39122ebfdd96d4d3f1b",
+      "published_at": "2026-12-16T11:30:00+09:00",
+      "security_code": "6625",
+      "company_name": "ＪＡＬＣＯ ＨＤ",
+      "title": "第１回無担保転換社債型新株予約権付社債の発行による調達資金の使途変更に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261216597540.pdf"
+    },
+    {
+      "id": "d4b3963855272c042263",
+      "published_at": "2026-12-16T11:30:00+09:00",
+      "security_code": "6625",
+      "company_name": "ＪＡＬＣＯ ＨＤ",
+      "title": "系統用蓄電池事業に係る匿名組合出資持分の追加取得及び大田原特別高圧蓄電所事業への出資参画に関する合意書締結のお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261216597526.pdf"
+    },
+    {
+      "id": "c661efcb74378bfe13fe",
+      "published_at": "2026-12-16T10:30:00+09:00",
+      "security_code": "1329",
+      "company_name": "Ｅ－ブラックロック",
+      "title": "上場ETF（管理会社：ブラックロック・ジャパン）に関する日々の開示事項",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261216597474.pdf"
+    },
+    {
+      "id": "b8210859931fe2ba7d3a",
+      "published_at": "2026-12-16T10:30:00+09:00",
+      "security_code": "9890",
+      "company_name": "マキヤ",
+      "title": "株式の立会外分売終了についてのお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261216597458.pdf"
+    },
+    {
+      "id": "700e570b9bfe2e93bc2f",
+      "published_at": "2026-12-16T10:00:00+09:00",
+      "security_code": "1671",
+      "company_name": "Ｅ－シンプレクス",
+      "title": "上場ＥＴＦ(管理会社：シンプレクス・アセット・マネジメント)に関する日々の開示事項",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261216597439.pdf"
+    },
+    {
+      "id": "405cd76d1d64a5d4586a",
+      "published_at": "2026-12-16T09:30:00+09:00",
+      "security_code": "3825",
+      "company_name": "ＲＥＭＩＸ",
+      "title": "（開示事項の経過）暗号資産（ビットコイン）の追加購入に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261215597154.pdf"
+    },
+    {
+      "id": "7292ee062e3ea1abb511",
+      "published_at": "2026-12-16T09:20:00+09:00",
+      "security_code": "1672",
+      "company_name": "Ｅ－ＷｉｓｄｏｍＴｒ",
+      "title": "上場ETF（管理会社：WisdomTree、外国投資法人：MSL）に関する日々の開示事項",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261216597404.pdf"
+    },
+    {
+      "id": "a8811b99b79e8b5dc5d5",
+      "published_at": "2026-12-16T09:20:00+09:00",
+      "security_code": "1672",
+      "company_name": "Ｅ－ＷｉｓｄｏｍＴｒ",
+      "title": "上場ETF（管理会社：WisdomTree、外国投資法人：CSL）に関する日々の開示事項",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261216597405.pdf"
+    },
+    {
+      "id": "3e413c98494b08d3e3f1",
+      "published_at": "2026-12-16T08:45:00+09:00",
+      "security_code": "4576",
+      "company_name": "Ｇ－ＤＷＴＩ",
+      "title": "フックス角膜内皮変性症治療剤「K-321」のグローバル第III相臨床試験の結果及び今後の方針に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261215597261.pdf"
+    },
     {
       "id": "d786d815855e87d9cda9",
       "published_at": "2026-12-15T14:30:00+09:00",
