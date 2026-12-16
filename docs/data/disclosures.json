@@ -1,7 +1,97 @@
 {
   "sample": false,
-  "last_success_at": "2026-12-16T11:34:43+09:00",
+  "last_success_at": "2026-12-16T12:52:47+09:00",
   "disclosures": [
+    {
+      "id": "6138575b7fed3bbd95d7",
+      "published_at": "2026-12-16T12:45:00+09:00",
+      "security_code": "1557",
+      "company_name": "Ｅ－ＳＳＧＡＴＣ",
+      "title": "State Street SPDR S&P500 ETFに関する日々の開示事項",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261216597622.pdf"
+    },
+    {
+      "id": "a1978088eb37c053dda5",
+      "published_at": "2026-12-16T12:40:00+09:00",
+      "security_code": "1326",
+      "company_name": "Ｅ－ワールド",
+      "title": "SPDRゴールド・シェアに関する日々の開示事項",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261216597621.pdf"
+    },
+    {
+      "id": "3f5101e402d33ed56ecf",
+      "published_at": "2026-12-16T12:35:00+09:00",
+      "security_code": "1349",
+      "company_name": "Ｅ－ＳＳＧＡ－ＳＩＮ",
+      "title": "アジア国債・公債ＥＴＦ（正式名称：ＡＢＦ汎アジア債券インデックス・ファンド）に関する日々の開示事項",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261216597620.pdf"
+    },
+    {
+      "id": "9463bee3440a03ba4d01",
+      "published_at": "2026-12-16T12:30:00+09:00",
+      "security_code": "3777",
+      "company_name": "Ｇ－環境フレンドリー",
+      "title": "Ubon Bio Ethanol Public Company Limitedとのバイオエタノール原料向けソルガムの開発に関する事業協力覚書締結のお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261216597566.pdf"
+    },
+    {
+      "id": "d5bcbfd08641163958e8",
+      "published_at": "2026-12-16T12:00:00+09:00",
+      "security_code": "3045",
+      "company_name": "カワサキ",
+      "title": "代表取締役の異動に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261216597556.pdf"
+    },
+    {
+      "id": "4b8837f0671df9d3caae",
+      "published_at": "2026-12-16T12:00:00+09:00",
+      "security_code": "3070",
+      "company_name": "Ｇ－ジェリービーンズ",
+      "title": "当社連結子会社による株式会社三紅の株式取得に関する基本合意締結のお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261216597442.pdf"
+    },
+    {
+      "id": "3becc9e9ef75757b13f4",
+      "published_at": "2026-12-16T12:00:00+09:00",
+      "security_code": "3070",
+      "company_name": "Ｇ－ジェリービーンズ",
+      "title": "当社連結子会社による株式会社三紅の株式取得に関する基本合意締結のお知らせ 補足説明資料",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261216597524.pdf"
+    },
+    {
+      "id": "a7d5423c763e58429a54",
+      "published_at": "2026-12-16T12:00:00+09:00",
+      "security_code": "5616",
+      "company_name": "Ｇ－雨風太陽",
+      "title": "株主優待制度の一部変更に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261216597496.pdf"
+    },
+    {
+      "id": "d065312820dbf311a53b",
+      "published_at": "2026-12-16T12:00:00+09:00",
+      "security_code": "9425",
+      "company_name": "ＲｅＹｕｕＪａｐａｎ",
+      "title": "2026年10月期 通期決算説明資料",
+      "category": "決算",
+      "importance": 3,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261216597470.pdf"
+    },
     {
       "id": "f3702817da2b794eac41",
       "published_at": "2026-12-16T11:30:00+09:00",
