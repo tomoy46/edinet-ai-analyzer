@@ -1,7 +1,17 @@
 {
   "sample": false,
-  "last_success_at": "2026-12-17T18:37:30+09:00",
+  "last_success_at": "2026-12-17T22:40:25+09:00",
   "disclosures": [
+    {
+      "id": "08a036d3c1f719a30950",
+      "published_at": "2026-12-17T20:45:00+09:00",
+      "security_code": "4395",
+      "company_name": "Ｇ－アクリート",
+      "title": "DAATRA Pte Ltd.との資本業務提携に向けた基本合意に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261217598848.pdf"
+    },
     {
       "id": "c644b3ac4246f6cc1df0",
       "published_at": "2026-12-17T18:00:00+09:00",
