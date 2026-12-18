@@ -1,7 +1,77 @@
 {
   "sample": false,
-  "last_success_at": "2026-12-18T18:24:19+09:00",
+  "last_success_at": "2026-12-18T22:15:05+09:00",
   "disclosures": [
+    {
+      "id": "0a57689d4b84926b6a1c",
+      "published_at": "2026-12-18T19:15:00+09:00",
+      "security_code": "2612",
+      "company_name": "かどや製油",
+      "title": "（変更）「株式会社ITG-Gホールディングスによる当社株式に対する公開買付けに関する賛同の意見表明及び応募推奨のお知らせ」の一部変更に関するお知らせ",
+      "category": "TOB",
+      "importance": 5,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261218599472.pdf"
+    },
+    {
+      "id": "8bf1ce368c3dcba729e5",
+      "published_at": "2026-12-18T19:15:00+09:00",
+      "security_code": "2612",
+      "company_name": "かどや製油",
+      "title": "（株）ITG-Gホールディングスによる公開買付届出書の訂正に伴う「かどや製油（株）の普通株式に対する公開買付けの開始に関するお知らせ」の変更について",
+      "category": "TOB",
+      "importance": 5,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261218599669.pdf"
+    },
+    {
+      "id": "18831f8607f780b68cbc",
+      "published_at": "2026-12-18T19:00:00+09:00",
+      "security_code": "4013",
+      "company_name": "Ｇ－勤次郎",
+      "title": "当社運営サービスへの不正アクセスおよび一部サービスの停止に関するお知らせ（第二報）",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261218599571.pdf"
+    },
+    {
+      "id": "0c5d18dd19547421176f",
+      "published_at": "2026-12-18T19:00:00+09:00",
+      "security_code": "6578",
+      "company_name": "コレックＨＤ",
+      "title": "当社グループサーバーへの不正アクセスに関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261218599673.pdf"
+    },
+    {
+      "id": "f52fc276cddb3a1238f2",
+      "published_at": "2026-12-18T18:55:00+09:00",
+      "security_code": "8798",
+      "company_name": "アドバンスクリエイト",
+      "title": "証券取引等監視委員会による課徴金納付命令の勧告についてのお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261218599640.pdf"
+    },
+    {
+      "id": "35095415466f4813399f",
+      "published_at": "2026-12-18T18:30:00+09:00",
+      "security_code": "4015",
+      "company_name": "Ｇ－ペイクラウドＨＤ",
+      "title": "当社連結子会社が提供するシステムへの不正アクセスに関するお知らせ（最終報：調査結果及び再発防止策について）",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261218599649.pdf"
+    },
+    {
+      "id": "845091473da48618f1a6",
+      "published_at": "2026-12-18T18:30:00+09:00",
+      "security_code": "6535",
+      "company_name": "アイモバイル",
+      "title": "令和９年度税制改正大綱におけるふるさと納税制度の見直しについて",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261218599606.pdf"
+    },
     {
       "id": "a6c5f6f0ecc2a426b587",
       "published_at": "2026-12-18T18:20:00+09:00",
