@@ -1,7 +1,917 @@
 {
   "sample": false,
-  "last_success_at": "2026-12-22T03:08:30+09:00",
+  "last_success_at": "2026-12-22T15:32:34+09:00",
   "disclosures": [
+    {
+      "id": "d04cd854a1ae08d25a3b",
+      "published_at": "2026-12-22T15:30:00+09:00",
+      "security_code": "1382",
+      "company_name": "ホーブ",
+      "title": "株式会社高橋企画による当社株式に対する公開買付けの結果並びに親会社、親会社以外の支配株主、主要株主及び主要株主である筆頭株主の異動に関するお知らせ",
+      "category": "TOB",
+      "importance": 5,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261221500292.pdf"
+    },
+    {
+      "id": "e632b9b1b74ded8a4706",
+      "published_at": "2026-12-22T15:30:00+09:00",
+      "security_code": "1382",
+      "company_name": "ホーブ",
+      "title": "当社株式の上場廃止及び当社株式の取扱いに関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261221500293.pdf"
+    },
+    {
+      "id": "5512fdbffe183620c48d",
+      "published_at": "2026-12-22T15:30:00+09:00",
+      "security_code": "2418",
+      "company_name": "ツカダグローバルＨＤ",
+      "title": "株主優待制度の一部変更（拡充） に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261222500763.pdf"
+    },
+    {
+      "id": "003abfb0a322dea503f7",
+      "published_at": "2026-12-22T15:30:00+09:00",
+      "security_code": "2586",
+      "company_name": "Ｇ－フルッタフルッタ",
+      "title": "REDAS株式会社の株式取得（子会社化）に関する株式譲渡契約締結のお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261221500384.pdf"
+    },
+    {
+      "id": "134d7fa94851897efa00",
+      "published_at": "2026-12-22T15:30:00+09:00",
+      "security_code": "2586",
+      "company_name": "Ｇ－フルッタフルッタ",
+      "title": "REDAS株式会社の株式取得（子会社化）に関する補足説明資料",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261221500385.pdf"
+    },
+    {
+      "id": "82c1b2b9bd94acd24169",
+      "published_at": "2026-12-22T15:30:00+09:00",
+      "security_code": "2653",
+      "company_name": "イオン九州",
+      "title": "コーナン商事株式会社との会社分割（簡易吸収分割）による事業承継に向けた基本合意書の締結に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261222500664.pdf"
+    },
+    {
+      "id": "ca8b3b9470dedf2ea2f4",
+      "published_at": "2026-12-22T15:30:00+09:00",
+      "security_code": "3036",
+      "company_name": "アルコニックス",
+      "title": "（開示事項の経過） 連結子会社間の合併（簡易合併）及び新会社の概要決定に関するお知らせ",
+      "category": "M&A",
+      "importance": 5,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261221500178.pdf"
+    },
+    {
+      "id": "bc721dbf1e11ff33b293",
+      "published_at": "2026-12-22T15:30:00+09:00",
+      "security_code": "3038",
+      "company_name": "神戸物産",
+      "title": "2026年11月度 月次IRニュース",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261221599833.pdf"
+    },
+    {
+      "id": "4aef447ce03f2f3539c8",
+      "published_at": "2026-12-22T15:30:00+09:00",
+      "security_code": "3038",
+      "company_name": "神戸物産",
+      "title": "連結子会社間の合併（簡易合併・略式合併）及び商号変更に関するお知らせ",
+      "category": "M&A",
+      "importance": 5,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261221599902.pdf"
+    },
+    {
+      "id": "d09252d00eca26391c81",
+      "published_at": "2026-12-22T15:30:00+09:00",
+      "security_code": "3113",
+      "company_name": "ＵＮＩＶＡ・Ｏａｋ",
+      "title": "連結子会社の第三者割当により発行される株式の募集及び子会社の異動に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261221500302.pdf"
+    },
+    {
+      "id": "f8da85102636e9203ef7",
+      "published_at": "2026-12-22T15:30:00+09:00",
+      "security_code": "3245",
+      "company_name": "ディア・ライフ",
+      "title": "当社役職員に対する譲渡制限付株式報酬としての自己株式の処分に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261221500305.pdf"
+    },
+    {
+      "id": "6fdcab90ed7ec1320e7e",
+      "published_at": "2026-12-22T15:30:00+09:00",
+      "security_code": "3462",
+      "company_name": "Ｒ－ＮＭＦ",
+      "title": "国内不動産の取得に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261222500678.pdf"
+    },
+    {
+      "id": "cb83fa53b6a7fe1b985d",
+      "published_at": "2026-12-22T15:30:00+09:00",
+      "security_code": "3496",
+      "company_name": "アズーム",
+      "title": "連結子会社からの配当金受領に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261222500799.pdf"
+    },
+    {
+      "id": "d52c15f3df0f387e17ab",
+      "published_at": "2026-12-22T15:30:00+09:00",
+      "security_code": "3563",
+      "company_name": "Ｆ＆ＬＣ",
+      "title": "投資単位の引下げに関する考え方及び方針等について",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261222500819.pdf"
+    },
+    {
+      "id": "06eac21bc127d282a17f",
+      "published_at": "2026-12-22T15:30:00+09:00",
+      "security_code": "3691",
+      "company_name": "Ｇ－デジタルプラス",
+      "title": "事業計画及び成長可能性に関する事項の説明資料",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261222500911.pdf"
+    },
+    {
+      "id": "4a53ad1ab9e63bd23ee2",
+      "published_at": "2026-12-22T15:30:00+09:00",
+      "security_code": "3697",
+      "company_name": "ＳＨＩＦＴ",
+      "title": "譲渡制限株式ユニット制度に基づく自己株式処分に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261222500887.pdf"
+    },
+    {
+      "id": "ef7ab548d715280ea7c6",
+      "published_at": "2026-12-22T15:30:00+09:00",
+      "security_code": "3900",
+      "company_name": "Ｇ－クラウドワークス",
+      "title": "（訂正）社外取締役候補者の辞退に伴う第15期定時株主総会付議議案の一部撤回について",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261222500549.pdf"
+    },
+    {
+      "id": "74718e8dcb9262b95ed3",
+      "published_at": "2026-12-22T15:30:00+09:00",
+      "security_code": "3964",
+      "company_name": "オークネット",
+      "title": "CVCファンドの設立に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261221500388.pdf"
+    },
+    {
+      "id": "8c540e3cc971ddb769fe",
+      "published_at": "2026-12-22T15:30:00+09:00",
+      "security_code": "3964",
+      "company_name": "オークネット",
+      "title": "連結子会社の一部事業撤退に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261221500389.pdf"
+    },
+    {
+      "id": "07e2ca9e396142dc9279",
+      "published_at": "2026-12-22T15:30:00+09:00",
+      "security_code": "4043",
+      "company_name": "トクヤマ",
+      "title": "（開示事項の変更）完全子会社の吸収合併に関するお知らせ",
+      "category": "M&A",
+      "importance": 5,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261215597034.pdf"
+    },
+    {
+      "id": "96645fd38be55d2ce856",
+      "published_at": "2026-12-22T15:30:00+09:00",
+      "security_code": "4287",
+      "company_name": "ジャストプラ",
+      "title": "自己株式の取得状況及び取得終了に関するお知らせ",
+      "category": "自社株買い",
+      "importance": 4,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261222500689.pdf"
+    },
+    {
+      "id": "e7c5dad21179837bf4a2",
+      "published_at": "2026-12-22T15:30:00+09:00",
+      "security_code": "4347",
+      "company_name": "ブロードメディア",
+      "title": "（開示事項の経過）臨時株主総会の不開催及び基準日の取消しに関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261221500006.pdf"
+    },
+    {
+      "id": "9ed92f11bccb7353055b",
+      "published_at": "2026-12-22T15:30:00+09:00",
+      "security_code": "4417",
+      "company_name": "Ｇ－グローバルセキュ",
+      "title": "オムロン デジタル株式会社との業務提携に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261222500938.pdf"
+    },
+    {
+      "id": "4168ed7c94cd4f63cfdf",
+      "published_at": "2026-12-22T15:30:00+09:00",
+      "security_code": "4554",
+      "company_name": "富士製薬",
+      "title": "主要株主の異動に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261222500834.pdf"
+    },
+    {
+      "id": "3349d471916d128f9bb0",
+      "published_at": "2026-12-22T15:30:00+09:00",
+      "security_code": "4716",
+      "company_name": "日本オラクル",
+      "title": "2027年5月期第2四半期決算短信〔日本基準〕(非連結)",
+      "category": "決算",
+      "importance": 3,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261209594099.pdf"
+    },
+    {
+      "id": "a85981eeebf3b876fd93",
+      "published_at": "2026-12-22T15:30:00+09:00",
+      "security_code": "4716",
+      "company_name": "日本オラクル",
+      "title": "2027年5月期(FY27)第2四半期 業績補足資料",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261209594131.pdf"
+    },
+    {
+      "id": "93f7b33d76c806841ccc",
+      "published_at": "2026-12-22T15:30:00+09:00",
+      "security_code": "4776",
+      "company_name": "ＣＹＢＯＺＵ",
+      "title": "2026年11月度 月次売上高推移のお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261221500126.pdf"
+    },
+    {
+      "id": "21b60491723934382227",
+      "published_at": "2026-12-22T15:30:00+09:00",
+      "security_code": "4931",
+      "company_name": "新日本製薬",
+      "title": "取締役に対する譲渡制限付株式報酬としての自己株式の処分に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261217598866.pdf"
+    },
+    {
+      "id": "58ed4da98f29f9986598",
+      "published_at": "2026-12-22T15:30:00+09:00",
+      "security_code": "4931",
+      "company_name": "新日本製薬",
+      "title": "取締役に対する業績連動型株式報酬（パフォーマンス・シェア・ユニット） としての自己株式の処分に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261217598868.pdf"
+    },
+    {
+      "id": "2ddcda6b4de824777065",
+      "published_at": "2026-12-22T15:30:00+09:00",
+      "security_code": "4931",
+      "company_name": "新日本製薬",
+      "title": "従業員に対する譲渡制限付株式報酬としての自己株式の処分に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261217598870.pdf"
+    },
+    {
+      "id": "5e64cd5c2e37a1c854a5",
+      "published_at": "2026-12-22T15:30:00+09:00",
+      "security_code": "4992",
+      "company_name": "北興化",
+      "title": "自己株式の消却に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261221500042.pdf"
+    },
+    {
+      "id": "cfc7a7532a66203d87f7",
+      "published_at": "2026-12-22T15:30:00+09:00",
+      "security_code": "5036",
+      "company_name": "日本ビジネスシステム",
+      "title": "支配株主等に関する事項について",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261222500540.pdf"
+    },
+    {
+      "id": "a462af6578b3f2c54574",
+      "published_at": "2026-12-22T15:30:00+09:00",
+      "security_code": "5707",
+      "company_name": "東邦鉛",
+      "title": "臨時株主総会招集のための基準日設定に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261222500633.pdf"
+    },
+    {
+      "id": "51fe32028c5527f31699",
+      "published_at": "2026-12-22T15:30:00+09:00",
+      "security_code": "6089",
+      "company_name": "ウィルグループ",
+      "title": "連結子会社からの配当金受領に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261222500936.pdf"
+    },
+    {
+      "id": "58f7f7e8dd41975b50ed",
+      "published_at": "2026-12-22T15:30:00+09:00",
+      "security_code": "6089",
+      "company_name": "ウィルグループ",
+      "title": "自己株式取得に係る事項の決定に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261222500919.pdf"
+    },
+    {
+      "id": "1f7f133fd8cb8af6e90d",
+      "published_at": "2026-12-22T15:30:00+09:00",
+      "security_code": "6093",
+      "company_name": "ミトラＧ",
+      "title": "持株会社体制への移行に向けた検討開始に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261222500551.pdf"
+    },
+    {
+      "id": "8075b101d4758096cf11",
+      "published_at": "2026-12-22T15:30:00+09:00",
+      "security_code": "6182",
+      "company_name": "Ｇ－メタリアル",
+      "title": "全社員を対象とする「作業禁止令」の実施に関するお知らせ～AIを活用するフェーズから、人間作業を禁止するフェーズへ転換～",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261222500636.pdf"
+    },
+    {
+      "id": "022fea9bd1068e139b74",
+      "published_at": "2026-12-22T15:30:00+09:00",
+      "security_code": "6289",
+      "company_name": "技研製作所",
+      "title": "（訂正）「有償ストック・オプション（新株予約権）の発行に関するお知らせ」の一部訂正のお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261222500907.pdf"
+    },
+    {
+      "id": "4651190e1d540d0ad441",
+      "published_at": "2026-12-22T15:30:00+09:00",
+      "security_code": "6289",
+      "company_name": "技研製作所",
+      "title": "有償ストック・オプション（新株予約権）の発行内容確定に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261222500849.pdf"
+    },
+    {
+      "id": "9422df1d1b09e95cc409",
+      "published_at": "2026-12-22T15:30:00+09:00",
+      "security_code": "6544",
+      "company_name": "ＪＥＳＨＤ",
+      "title": "連結子会社からの配当金受領に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261222500687.pdf"
+    },
+    {
+      "id": "2fda93c5825dd744f820",
+      "published_at": "2026-12-22T15:30:00+09:00",
+      "security_code": "6750",
+      "company_name": "エレコム",
+      "title": "社員持株会を通じた譲渡制限付株式付与のための第三者割当による自己株式の処分の払込完了及び一部失権に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261221500321.pdf"
+    },
+    {
+      "id": "8350f0d6e7c394499605",
+      "published_at": "2026-12-22T15:30:00+09:00",
+      "security_code": "7013",
+      "company_name": "ＩＨＩ",
+      "title": "主要株主の異動に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261222500930.pdf"
+    },
+    {
+      "id": "e4da2b1aa45e8570a49b",
+      "published_at": "2026-12-22T15:30:00+09:00",
+      "security_code": "7090",
+      "company_name": "Ｇ－リグア",
+      "title": "支払解決金（特別損失）の計上に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261222500655.pdf"
+    },
+    {
+      "id": "eb68b54abf96339922fa",
+      "published_at": "2026-12-22T15:30:00+09:00",
+      "security_code": "7148",
+      "company_name": "ＦＰＧ",
+      "title": "コミットメントライン契約の締結に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261221500129.pdf"
+    },
+    {
+      "id": "1de469eba2f1b87fb554",
+      "published_at": "2026-12-22T15:30:00+09:00",
+      "security_code": "7213",
+      "company_name": "レシップＨＤ",
+      "title": "資本コストや株価を意識した経営の実現に向けた対応について（アップデート）",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261221599778.pdf"
+    },
+    {
+      "id": "1538f249261d74c35f31",
+      "published_at": "2026-12-22T15:30:00+09:00",
+      "security_code": "7351",
+      "company_name": "Ｇ－グッドパッチ",
+      "title": "アシアル株式会社の株式の取得（子会社化）に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261222500728.pdf"
+    },
+    {
+      "id": "1d225824d099ad3c5f23",
+      "published_at": "2026-12-22T15:30:00+09:00",
+      "security_code": "7361",
+      "company_name": "Ｇ－ＨＣＨ",
+      "title": "譲渡制限付株式報酬としての自己株式の処分に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261222500888.pdf"
+    },
+    {
+      "id": "c75a4b47f4e228a46f20",
+      "published_at": "2026-12-22T15:30:00+09:00",
+      "security_code": "7372",
+      "company_name": "Ｇ－デコルテＨＤ",
+      "title": "支配株主等に関する事項について",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261222500441.pdf"
+    },
+    {
+      "id": "57e553a8016f36786e49",
+      "published_at": "2026-12-22T15:30:00+09:00",
+      "security_code": "7372",
+      "company_name": "Ｇ－デコルテＨＤ",
+      "title": "譲渡制限付株式報酬としての自己株式の処分に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261222500444.pdf"
+    },
+    {
+      "id": "390836c762a63522d0f5",
+      "published_at": "2026-12-22T15:30:00+09:00",
+      "security_code": "7516",
+      "company_name": "コーナン商",
+      "title": "イオン九州株式会社との会社分割（簡易吸収分割）による事業承継に向けた基本合意書の締結に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261222500597.pdf"
+    },
+    {
+      "id": "34d6207e764bd205541c",
+      "published_at": "2026-12-22T15:30:00+09:00",
+      "security_code": "7581",
+      "company_name": "サイゼリヤ",
+      "title": "譲渡制限付株式報酬としての自己株式の処分の払込完了に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261207592755.pdf"
+    },
+    {
+      "id": "059cf92710e25747bb92",
+      "published_at": "2026-12-22T15:30:00+09:00",
+      "security_code": "8595",
+      "company_name": "ＪＡＦＣＯ",
+      "title": "投資有価証券売却益（特別利益）の計上見込みに関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261222500771.pdf"
+    },
+    {
+      "id": "89546fec32c34e1ec0f5",
+      "published_at": "2026-12-22T15:30:00+09:00",
+      "security_code": "8713",
+      "company_name": "フィデアＨＤ",
+      "title": "当社完全子会社である荘内銀行及び北都銀行の合併に係る認可取得に関するお知らせ",
+      "category": "M&A",
+      "importance": 5,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261221599772.pdf"
+    },
+    {
+      "id": "512a2c8fc371bd38146f",
+      "published_at": "2026-12-22T15:30:00+09:00",
+      "security_code": "8789",
+      "company_name": "フィンテック",
+      "title": "取締役、執行役員及び従業員並びに子会社取締役及び執行役員に対する譲渡制限付株式（報酬）としての自己株式の処分に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261222500942.pdf"
+    },
+    {
+      "id": "839fc29189b38b139c92",
+      "published_at": "2026-12-22T15:30:00+09:00",
+      "security_code": "8944",
+      "company_name": "ランビジネス",
+      "title": "完全子会社3社の吸収合併（簡易合併・略式合併）及び債権放棄に関するお知らせ",
+      "category": "M&A",
+      "importance": 5,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261222500598.pdf"
+    },
+    {
+      "id": "a9a24f021b9f90f8a933",
+      "published_at": "2026-12-22T15:30:00+09:00",
+      "security_code": "8954",
+      "company_name": "Ｒ－オリックスＦ",
+      "title": "国内不動産信託受益権の譲渡（マルエツさがみ野店）に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261222500829.pdf"
+    },
+    {
+      "id": "b12ad3715d54f13dba68",
+      "published_at": "2026-12-22T15:30:00+09:00",
+      "security_code": "8954",
+      "company_name": "Ｒ－オリックスＦ",
+      "title": "2026年12月22日公表のプレスリリースに関する補足説明資料",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261222500848.pdf"
+    },
+    {
+      "id": "036a96eb02948dd50ed7",
+      "published_at": "2026-12-22T15:30:00+09:00",
+      "security_code": "8967",
+      "company_name": "Ｒ－ニホンロジ",
+      "title": "国内不動産信託受益権の譲渡完了に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261222500854.pdf"
+    },
+    {
+      "id": "000fc06143517347a50f",
+      "published_at": "2026-12-22T15:30:00+09:00",
+      "security_code": "8967",
+      "company_name": "Ｒ－ニホンロジ",
+      "title": "資産運用会社における人事異動に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261222500859.pdf"
+    },
+    {
+      "id": "cf0f0ad392cdccff3e47",
+      "published_at": "2026-12-22T15:30:00+09:00",
+      "security_code": "9202",
+      "company_name": "ＡＮＡ",
+      "title": "株式会社リージョナルプラスウイングスの株式交換による完全子会社化の日程変更に関するお知らせ",
+      "category": "M&A",
+      "importance": 5,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261221500295.pdf"
+    },
+    {
+      "id": "163184ec816cb274a20b",
+      "published_at": "2026-12-22T15:30:00+09:00",
+      "security_code": "9253",
+      "company_name": "Ｇ－スローガン",
+      "title": "ビジョン及び資本政策の基本方針の策定に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261219599722.pdf"
+    },
+    {
+      "id": "d2538f0f8fc073ea6b73",
+      "published_at": "2026-12-22T15:30:00+09:00",
+      "security_code": "9253",
+      "company_name": "Ｇ－スローガン",
+      "title": "2027年2月期（第22期）配当予想の修正に関するお知らせ",
+      "category": "その他",
+      "importance": 3,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261219599723.pdf"
+    },
+    {
+      "id": "f4a3fa3dde0ce34ac762",
+      "published_at": "2026-12-22T15:30:00+09:00",
+      "security_code": "9253",
+      "company_name": "Ｇ－スローガン",
+      "title": "有償ストック・オプション（新株予約権）の発行に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261219599710.pdf"
+    },
+    {
+      "id": "cf3c32f8473e22d9a3b3",
+      "published_at": "2026-12-22T15:30:00+09:00",
+      "security_code": "9253",
+      "company_name": "Ｇ－スローガン",
+      "title": "2027年2月期 第3四半期決算短信〔日本基準〕（連結）",
+      "category": "決算",
+      "importance": 3,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261219599711.pdf"
+    },
+    {
+      "id": "53d2fff933b5bfca4a6c",
+      "published_at": "2026-12-22T15:30:00+09:00",
+      "security_code": "9253",
+      "company_name": "Ｇ－スローガン",
+      "title": "2027年2月期 第3四半期決算説明資料",
+      "category": "決算",
+      "importance": 3,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261219599712.pdf"
+    },
+    {
+      "id": "c830b11c7946ad85a6e5",
+      "published_at": "2026-12-22T15:30:00+09:00",
+      "security_code": "9399",
+      "company_name": "ビート",
+      "title": "臨時株主総会の決議事項（第三者割当による新株式及び新株予約権の発行）の実施時期の延長について",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261222500880.pdf"
+    },
+    {
+      "id": "7a8f3dfe551ce45ac24c",
+      "published_at": "2026-12-22T15:30:00+09:00",
+      "security_code": "9475",
+      "company_name": "昭文社ＨＤ",
+      "title": "株式会社ＭＳＥによる当社株式に対する公開買付けの結果並びに 親会社、その他の関係会社及び主要株主である筆頭株主の異動に関するお知らせ",
+      "category": "TOB",
+      "importance": 5,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261222500959.pdf"
+    },
+    {
+      "id": "cecd07ca9cd0eb216cef",
+      "published_at": "2026-12-22T15:30:00+09:00",
+      "security_code": "9519",
+      "company_name": "レノバ",
+      "title": "2026年11月売電量のお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261222500793.pdf"
+    },
+    {
+      "id": "f62aac6a6484103783fe",
+      "published_at": "2026-12-22T15:30:00+09:00",
+      "security_code": "9610",
+      "company_name": "ウィルソンＷＬＷ",
+      "title": "臨時株主総会招集のための基準日設定に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261222500622.pdf"
+    },
+    {
+      "id": "e79e48d889f72f538f9f",
+      "published_at": "2026-12-22T15:30:00+09:00",
+      "security_code": "9823",
+      "company_name": "マミーマートＨＤ",
+      "title": "支配株主等に関する事項について",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261222500482.pdf"
+    },
+    {
+      "id": "6e8c54ae1ddcb3e96458",
+      "published_at": "2026-12-22T15:00:00+09:00",
+      "security_code": "1447",
+      "company_name": "Ｇ－ＳＡＡＦＨＤ",
+      "title": "再発防止策に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261222500644.pdf"
+    },
+    {
+      "id": "b373e96a99a0ff9b738b",
+      "published_at": "2026-12-22T15:00:00+09:00",
+      "security_code": "1447",
+      "company_name": "Ｇ－ＳＡＡＦＨＤ",
+      "title": "内部統制報告書の訂正報告書の提出に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261222500653.pdf"
+    },
+    {
+      "id": "bec44ef5a6095154eead",
+      "published_at": "2026-12-22T15:00:00+09:00",
+      "security_code": "1447",
+      "company_name": "Ｇ－ＳＡＡＦＨＤ",
+      "title": "連結子会社からの配当金受領に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261222500666.pdf"
+    },
+    {
+      "id": "ec18e4701083f12ba9fb",
+      "published_at": "2026-12-22T15:00:00+09:00",
+      "security_code": "1967",
+      "company_name": "ヤマト",
+      "title": "資本コストや株価を意識した経営の実現に向けた対応（アップデート）について",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261221500202.pdf"
+    },
+    {
+      "id": "92f617240819f8565e1f",
+      "published_at": "2026-12-22T15:00:00+09:00",
+      "security_code": "1979",
+      "company_name": "大気社",
+      "title": "代表取締役の異動（退任）に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261222500608.pdf"
+    },
+    {
+      "id": "6ed658ce1a7a26779048",
+      "published_at": "2026-12-22T15:00:00+09:00",
+      "security_code": "3988",
+      "company_name": "ＳＹＳＨＤ",
+      "title": "譲渡制限付株式報酬としての新株式発行の払込完了に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261222500511.pdf"
+    },
+    {
+      "id": "8dbc5d8fae317b16403c",
+      "published_at": "2026-12-22T15:00:00+09:00",
+      "security_code": "5852",
+      "company_name": "アーレスティ",
+      "title": "組織改編・人事異動に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261222500898.pdf"
+    },
+    {
+      "id": "5b440bd7ed91e868326f",
+      "published_at": "2026-12-22T15:00:00+09:00",
+      "security_code": "7819",
+      "company_name": "粧美堂",
+      "title": "譲渡制限付株式報酬としての自己株式処分に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261222500766.pdf"
+    },
+    {
+      "id": "1af2085da939475d3991",
+      "published_at": "2026-12-22T14:30:00+09:00",
+      "security_code": "1795",
+      "company_name": "マサル",
+      "title": "譲渡制限付株式報酬としての自己株式の処分に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261221500165.pdf"
+    },
+    {
+      "id": "8001a5c1c960d4d18388",
+      "published_at": "2026-12-22T14:30:00+09:00",
+      "security_code": "6989",
+      "company_name": "北電工業",
+      "title": "（変更）「株式会社BCJ-116による当社株式に対する公開買付けに関する賛同の意見表明及び応募推奨のお知らせ」の一部変更について",
+      "category": "TOB",
+      "importance": 5,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261222500861.pdf"
+    },
+    {
+      "id": "60bde4c3fccf4544d3c3",
+      "published_at": "2026-12-22T14:30:00+09:00",
+      "security_code": "6989",
+      "company_name": "北電工業",
+      "title": "（変更）公開買付届出書の訂正届出書の提出に伴う「北陸電気工業株式会社の普通株式に対する公開買付けの開始に関するお知らせ」の変更に関するお知らせ",
+      "category": "TOB",
+      "importance": 5,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261222500869.pdf"
+    },
+    {
+      "id": "858f7292c8ee366f62d8",
+      "published_at": "2026-12-22T14:00:00+09:00",
+      "security_code": "3058",
+      "company_name": "三洋堂ＨＤ",
+      "title": "非上場の親会社等の中間決算情報に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261222500615.pdf"
+    },
+    {
+      "id": "88be47e4d6fa543bbfd9",
+      "published_at": "2026-12-22T14:00:00+09:00",
+      "security_code": "3299",
+      "company_name": "ムゲンエステート",
+      "title": "業績予想及び配当予想の修正に関するお知らせ",
+      "category": "その他",
+      "importance": 3,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261217598457.pdf"
+    },
+    {
+      "id": "8166f6f6405914e2667e",
+      "published_at": "2026-12-22T14:00:00+09:00",
+      "security_code": "6054",
+      "company_name": "リブセンス",
+      "title": "来期役員体制に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261221599904.pdf"
+    },
+    {
+      "id": "d79a7eb1c97296c4cea2",
+      "published_at": "2026-12-22T14:00:00+09:00",
+      "security_code": "8544",
+      "company_name": "京葉銀",
+      "title": "（開示事項の経過）連結子会社の株式の追加取得による完全子会社化に関する譲渡契約締結のお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261221599819.pdf"
+    },
+    {
+      "id": "87875825d103e4da457a",
+      "published_at": "2026-12-22T13:35:00+09:00",
+      "security_code": "3189",
+      "company_name": "ＡＮＡＰ",
+      "title": "連結子会社の商号変更に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261222500795.pdf"
+    },
+    {
+      "id": "caff7df50338ed516635",
+      "published_at": "2026-12-22T13:35:00+09:00",
+      "security_code": "3189",
+      "company_name": "ＡＮＡＰ",
+      "title": "連結子会社の商号変更に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261222500801.pdf"
+    },
+    {
+      "id": "7050dd8f935cd3d81487",
+      "published_at": "2026-12-22T13:30:00+09:00",
+      "security_code": "8946",
+      "company_name": "エイシアンスター",
+      "title": "販売用不動産の売却に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261222500579.pdf"
+    },
+    {
+      "id": "d7b733b13c8362505d40",
+      "published_at": "2026-12-22T13:00:00+09:00",
+      "security_code": "3776",
+      "company_name": "ＢＢタワー",
+      "title": "2026年12月期通期業績予想の修正（上方修正）ならびに配当予想の修正（特別配当の実施・増配）に関するお知らせ",
+      "category": "増配",
+      "importance": 4,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261221500199.pdf"
+    },
+    {
+      "id": "e9a2d7bd29f533d6dec6",
+      "published_at": "2026-12-22T13:00:00+09:00",
+      "security_code": "6151",
+      "company_name": "日東工器",
+      "title": "2027年3月期中間決算説明 質疑応答集",
+      "category": "決算",
+      "importance": 3,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261221500173.pdf"
+    },
+    {
+      "id": "0f3eb7b9af29a7c56830",
+      "published_at": "2026-12-22T12:45:00+09:00",
+      "security_code": "1557",
+      "company_name": "Ｅ－ＳＳＧＡＴＣ",
+      "title": "State Street SPDR S&P500 ETFに関する日々の開示事項",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261222500754.pdf"
+    },
     {
       "id": "bd6d9c5c80ff18e57085",
       "published_at": "2026-12-21T19:00:00+09:00",
