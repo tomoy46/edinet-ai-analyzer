@@ -1,7 +1,17 @@
 {
   "sample": false,
-  "last_success_at": "2026-12-24T19:06:01+09:00",
+  "last_success_at": "2026-12-24T23:16:25+09:00",
   "disclosures": [
+    {
+      "id": "e842eb7cf59ae4914058",
+      "published_at": "2026-12-24T19:48:00+09:00",
+      "security_code": "3839",
+      "company_name": "ＯＤＫ",
+      "title": "当社が提供する「教育研修事業総合サイト」向けシステムへの不正アクセスに関するお詫びとお知らせ（速報）",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261224502838.pdf"
+    },
     {
       "id": "01906fb5ff5c81b98ea8",
       "published_at": "2026-12-24T19:00:00+09:00",
