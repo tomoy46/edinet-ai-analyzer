@@ -1,7 +1,17 @@
 {
   "sample": false,
-  "last_success_at": "2026-12-25T19:15:44+09:00",
+  "last_success_at": "2026-12-25T23:12:52+09:00",
   "disclosures": [
+    {
+      "id": "7ef2145ba9c3da0ebcbf",
+      "published_at": "2026-12-25T22:00:00+09:00",
+      "security_code": "4819",
+      "company_name": "デジタルガレージ",
+      "title": "連結子会社の会社分割（新設分割）による子会社設立に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261225503886.pdf"
+    },
     {
       "id": "cd4a6e853bfbb5933fb8",
       "published_at": "2026-12-25T19:00:00+09:00",
