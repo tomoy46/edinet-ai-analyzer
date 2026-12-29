@@ -1,7 +1,147 @@
 {
   "sample": false,
-  "last_success_at": "2026-12-29T15:55:43+09:00",
+  "last_success_at": "2026-12-29T19:45:09+09:00",
   "disclosures": [
+    {
+      "id": "1510e843f1c3a508944d",
+      "published_at": "2026-12-29T18:00:00+09:00",
+      "security_code": "3093",
+      "company_name": "トレファク",
+      "title": "当社ECサイトへの不正アクセスによる個人情報漏えいのおそれに関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261229504936.pdf"
+    },
+    {
+      "id": "7aced3ebe12a39940908",
+      "published_at": "2026-12-29T18:00:00+09:00",
+      "security_code": "6634",
+      "company_name": "ＪＮグループ",
+      "title": "（訂正）「2026年11月期 中間決算短信〔日本基準〕（連結）」及び「2026年11月期 第３四半期決算短信〔日本基準〕（連結）」の一部訂正について",
+      "category": "決算",
+      "importance": 3,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261229504955.pdf"
+    },
+    {
+      "id": "7abf97275fff0ea28a00",
+      "published_at": "2026-12-29T17:30:00+09:00",
+      "security_code": "3350",
+      "company_name": "メタプラネット",
+      "title": "株式会社メタプラネット・ベンチャーズを通じたナッジ株式会社への投資に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261229504905.pdf"
+    },
+    {
+      "id": "63ddf42d768b06b9f4b1",
+      "published_at": "2026-12-29T17:00:00+09:00",
+      "security_code": "7990",
+      "company_name": "グローブライド",
+      "title": "執行役員の担当業務の変更および人事異動に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261229504833.pdf"
+    },
+    {
+      "id": "51375fc71f099fa39db1",
+      "published_at": "2026-12-29T16:30:00+09:00",
+      "security_code": "7578",
+      "company_name": "ニチリョク",
+      "title": "再発防止策の公表時期の延期に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261229504876.pdf"
+    },
+    {
+      "id": "60d94f9466b3adbf7350",
+      "published_at": "2026-12-29T16:00:00+09:00",
+      "security_code": "2330",
+      "company_name": "フォーサイド",
+      "title": "（開示事項の経過）特別利益の計上見込みに関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261229504851.pdf"
+    },
+    {
+      "id": "0bcd67ef0ec103b49618",
+      "published_at": "2026-12-29T16:00:00+09:00",
+      "security_code": "2330",
+      "company_name": "フォーサイド",
+      "title": "取締役の辞任に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261229504854.pdf"
+    },
+    {
+      "id": "bd248c5cc154e48aaa61",
+      "published_at": "2026-12-29T16:00:00+09:00",
+      "security_code": "2388",
+      "company_name": "Ｇ－ウェッジＨＤ",
+      "title": "事業計画及び成長可能性に関する事項",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261229504864.pdf"
+    },
+    {
+      "id": "fca0d7231150e4609acc",
+      "published_at": "2026-12-29T16:00:00+09:00",
+      "security_code": "2388",
+      "company_name": "Ｇ－ウェッジＨＤ",
+      "title": "支配株主等に関する事項について",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261229504867.pdf"
+    },
+    {
+      "id": "24f294532b96f2883751",
+      "published_at": "2026-12-29T16:00:00+09:00",
+      "security_code": "2388",
+      "company_name": "Ｇ－ウェッジＨＤ",
+      "title": "（経過開示、訂正）主要株主及びその他の関係会社の異動に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261229504869.pdf"
+    },
+    {
+      "id": "395f95b810999d47e3a9",
+      "published_at": "2026-12-29T16:00:00+09:00",
+      "security_code": "4613",
+      "company_name": "関ペイント",
+      "title": "自己株式の消却完了に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261204591915.pdf"
+    },
+    {
+      "id": "19bee09e7750f35c346f",
+      "published_at": "2026-12-29T16:00:00+09:00",
+      "security_code": "7522",
+      "company_name": "ワタミ",
+      "title": "株式会社Wisdomによる当社株式に対する公開買付けの結果並びに親会社、その他の関係会社、主要株主である筆頭株主及び主要株主の異動に関するお知らせ",
+      "category": "TOB",
+      "importance": 5,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261229504872.pdf"
+    },
+    {
+      "id": "8df0716ba35c57209c2c",
+      "published_at": "2026-12-29T16:00:00+09:00",
+      "security_code": "8798",
+      "company_name": "アドバンスクリエイト",
+      "title": "支配株主等に関する事項について",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261229504865.pdf"
+    },
+    {
+      "id": "cdca257c79f2b10e4c08",
+      "published_at": "2026-12-29T16:00:00+09:00",
+      "security_code": "8798",
+      "company_name": "アドバンスクリエイト",
+      "title": "第31回定時株主総会における議決権行使結果に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261229504868.pdf"
+    },
     {
       "id": "1fd1a130f05127040285",
       "published_at": "2026-12-29T15:50:00+09:00",
