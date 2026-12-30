@@ -1,7 +1,157 @@
 {
   "sample": false,
-  "last_success_at": "2026-12-30T01:43:33+09:00",
+  "last_success_at": "2026-12-30T14:59:46+09:00",
   "disclosures": [
+    {
+      "id": "fec75e522c7fda36de7a",
+      "published_at": "2026-12-30T12:30:00+09:00",
+      "security_code": "3350",
+      "company_name": "メタプラネット",
+      "title": "臨時株主総会の決議結果に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261230504999.pdf"
+    },
+    {
+      "id": "adb48419f508a76d0c2b",
+      "published_at": "2026-12-30T12:20:00+09:00",
+      "security_code": "1557",
+      "company_name": "Ｅ－ＳＳＧＡＴＣ",
+      "title": "State Street SPDR S&P500 ETFに関する日々の開示事項",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261230505034.pdf"
+    },
+    {
+      "id": "bf20c7bd4ce23105f6af",
+      "published_at": "2026-12-30T12:15:00+09:00",
+      "security_code": "1326",
+      "company_name": "Ｅ－ワールド",
+      "title": "SPDRゴールド・シェアに関する日々の開示事項",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261230505033.pdf"
+    },
+    {
+      "id": "d97b3270f8b5ab1f65fa",
+      "published_at": "2026-12-30T12:10:00+09:00",
+      "security_code": "1349",
+      "company_name": "Ｅ－ＳＳＧＡ－ＳＩＮ",
+      "title": "アジア国債・公債ＥＴＦ（正式名称：ＡＢＦ汎アジア債券インデックス・ファンド）に関する日々の開示事項",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261230505032.pdf"
+    },
+    {
+      "id": "860d0162a645a20444f1",
+      "published_at": "2026-12-30T12:00:00+09:00",
+      "security_code": "7603",
+      "company_name": "ジーイエット",
+      "title": "営業外収益及び営業外費用の計上に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261230505017.pdf"
+    },
+    {
+      "id": "8a2d0f4cc855f4e549f7",
+      "published_at": "2026-12-30T12:00:00+09:00",
+      "security_code": "9425",
+      "company_name": "ＲｅＹｕｕＪａｐａｎ",
+      "title": "その他の関係会社の異動並びに主要株主及び主要株主である筆頭株主の異動に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261230505008.pdf"
+    },
+    {
+      "id": "15266717b4b122e8e7d9",
+      "published_at": "2026-12-30T11:30:00+09:00",
+      "security_code": "2070",
+      "company_name": "Ｎ－三菱ＵＦＪ証ＨＤ",
+      "title": "上場ETN（発行者：三菱UFJ証券ホールディングス株式会社）に関する日々の開示事項",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261230504998.pdf"
+    },
+    {
+      "id": "4577481aed9ebe03ce6b",
+      "published_at": "2026-12-30T11:00:00+09:00",
+      "security_code": "1382",
+      "company_name": "ホーブ",
+      "title": "臨時株主総会招集のための基準日設定に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261223501186.pdf"
+    },
+    {
+      "id": "776a874bfa40bf8d93a2",
+      "published_at": "2026-12-30T10:00:00+09:00",
+      "security_code": "1329",
+      "company_name": "Ｅ－ブラックロック",
+      "title": "上場ETF（管理会社：ブラックロック・ジャパン）に関する日々の開示事項",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261230504886.pdf"
+    },
+    {
+      "id": "9e0df12ee1c0651b41d1",
+      "published_at": "2026-12-30T10:00:00+09:00",
+      "security_code": "1671",
+      "company_name": "Ｅ－シンプレクス",
+      "title": "上場ＥＴＦ(管理会社：シンプレクス・アセット・マネジメント)に関する日々の開示事項",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261230504990.pdf"
+    },
+    {
+      "id": "8a1abda1d01cbca1a01e",
+      "published_at": "2026-12-30T09:00:00+09:00",
+      "security_code": "6527",
+      "company_name": "Ｐ－ワカ製作所",
+      "title": "支配株主等に関する事項について",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261229504862.pdf"
+    },
+    {
+      "id": "375e92bb8f61d0303f5d",
+      "published_at": "2026-12-30T08:30:00+09:00",
+      "security_code": "1672",
+      "company_name": "Ｅ－ＷｉｓｄｏｍＴｒ",
+      "title": "上場ETF（管理会社：WisdomTree、外国投資法人：MSL）に関する日々の開示事項",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261230504979.pdf"
+    },
+    {
+      "id": "35cbecd7429062e27cf4",
+      "published_at": "2026-12-30T08:30:00+09:00",
+      "security_code": "1672",
+      "company_name": "Ｅ－ＷｉｓｄｏｍＴｒ",
+      "title": "上場ETF（管理会社：WisdomTree、外国投資法人：CSL）に関する日々の開示事項",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261230504980.pdf"
+    },
+    {
+      "id": "dc75990ccbbd0b1279f9",
+      "published_at": "2026-12-30T08:30:00+09:00",
+      "security_code": "8166",
+      "company_name": "タカキュー",
+      "title": "（開示事項の経過）事業の譲受け（飲食事業への参入）に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261229504809.pdf"
+    },
+    {
+      "id": "79cd4b26d72397df2d3a",
+      "published_at": "2026-12-30T08:00:00+09:00",
+      "security_code": "2687",
+      "company_name": "ＣＶＳベイ",
+      "title": "2027年２月期月次業績（速報）に関するお知らせ",
+      "category": "その他",
+      "importance": 1,
+      "pdf_url": "https://www.release.tdnet.info/inbs/140120261229504882.pdf"
+    },
     {
       "id": "1510e843f1c3a508944d",
       "published_at": "2026-12-29T18:00:00+09:00",
